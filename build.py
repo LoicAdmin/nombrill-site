@@ -27,6 +27,10 @@ DESC_DEFAULT = ("NOMBRILL, la serpillière pour raclette qui se pose autour du m
 
 NOINDEX = ("admin.html", "merci.html", "404.html")
 
+# Mesure d'audience sans cookie ni stockage dans le navigateur (Cloudflare Web Analytics, compte de Loïc, site nombrill.fr)
+STATS = ("<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
+         "data-cf-beacon='{\"token\": \"d69687eb373b4363b6b3bf0a09395241\"}'></script>")
+
 
 def head(title, desc, fname="index.html"):
     url = "https://nombrill.fr/" + ("" if fname == "index.html" else fname)
@@ -110,6 +114,7 @@ def page(fname, title, body, desc=DESC_DEFAULT, scripts="", body_attr=""):
 </main>
 {FOOTER}
 {scripts}
+{STATS}
 </body>
 </html>
 """
