@@ -16,7 +16,7 @@ INDEX = f"""
     <div class="hero-text">
       <span class="eyebrow">Serpillière pour raclette</span>
       <h1 id="h-hero" data-words>Elle se pose autour du manche, sans rien dévisser.</h1>
-      <p class="lead">Une toile percée au centre, fermée par trois pressions et bloquée par un collier : elle est tenue au centre pour qu'elle reste sous la raclette.</p>
+      <p class="lead">La toile a un trou au milieu. On la passe autour du manche, on ferme les trois pressions, et un collier la tient en bas.</p>
       <ul class="facts" aria-label="En bref">
         <li><b data-price="classic">12,90 €</b> prix de lancement visé</li>
         <li>Manches de <b>20 à 28 mm</b></li>
@@ -41,8 +41,8 @@ INDEX = f"""
     <div class="txt" data-reveal>
       <span class="eyebrow">Le problème</span>
       <h2 id="h-problem">Une serpillière posée sur une raclette finit toujours à côté.</h2>
-      <p>Rien ne la retient : au bout de trois allers-retours, elle a glissé, la lame frotte le sol à nu et il faut se baisser pour la remettre en place.</p>
-      <p>NOMBRILL règle ça par le centre. Le manche traverse la toile, et la toile reste en place.</p>
+      <p>Rien ne la tient. Après quelques passages, elle a glissé, la lame frotte le carrelage à nu et il faut se baisser pour la remettre.</p>
+      <p>Avec NOMBRILL, le manche passe à travers la toile. Elle est tenue par le milieu, là où on appuie.</p>
     </div>
     <figure class="frame" data-reveal style="--d:120ms">
       <img src="img/glisse.webp" width="1400" height="1000" loading="lazy" alt="Une serpillière classique qui a glissé de sous une raclette et traîne au sol à côté de la lame">
@@ -56,13 +56,13 @@ INDEX = f"""
       <img src="img/detail.webp" width="1200" height="1200" loading="lazy" alt="Gros plan sur l'œillet renforcé : la couronne jaune cousue au point zigzag et le collier serré autour du manche">
     </figure>
     <div class="txt" data-reveal style="--d:120ms">
-      <span class="eyebrow">Le détail qui tient</span>
-      <h2 id="h-detail">Un œillet renforcé.</h2>
+      <span class="eyebrow">L'œillet</span>
+      <h2 id="h-detail">Le trou du milieu, bordé et renforcé.</h2>
       <ul class="specs">
-        <li><b data-count="30" data-pre="Ø ">Ø 30</b><span><strong>Œillet ourlé</strong>Œillet bordé de biais pour résister aux lavages.</span></li>
-        <li><b data-count="80" data-pre="Ø ">Ø 80</b><span><strong>Couronne double épaisseur</strong>Elle répartit l'effort autour du manche.</span></li>
-        <li><b data-count="3">3</b><span><strong>Pressions en résine</strong>La fente s'ouvre pour passer le manche, puis se referme.</span></li>
-        <li><b>20-28</b><span><strong>Collier en silicone</strong>Une taille par diamètre de manche, en millimètres.</span></li>
+        <li><b data-count="30" data-pre="Ø ">Ø 30</b><span><strong>Œillet bordé</strong>Un biais cousu tout autour du trou.</span></li>
+        <li><b data-count="80" data-pre="Ø ">Ø 80</b><span><strong>Couronne double épaisseur</strong>Deux épaisseurs de tissu autour du trou, là où ça force.</span></li>
+        <li><b data-count="3">3</b><span><strong>Pressions en résine</strong>On ouvre, on passe le manche, on referme.</span></li>
+        <li><b>20-28</b><span><strong>Collier en silicone</strong>Neuf tailles, de 20 à 28 mm, selon votre manche.</span></li>
       </ul>
     </div>
   </div>
@@ -80,7 +80,7 @@ INDEX = f"""
       <li class="step" data-reveal><div class="ill">{ILL_WRAP}</div><span class="n">03</span><h3>Rabattre</h3><p>Glissez les bords dans les deux fentes pour couvrir la lame.</p></li>
       <li class="step" data-reveal><div class="ill">{ILL_WRING}</div><span class="n">04</span><h3>Essorer</h3><p>Dans le seau, bloquez la toile au fond et tournez le manche.</p></li>
     </ol>
-    <div class="steps-foot"><a class="more" href="pose.html">Voir la démonstration en 3D</a></div>
+    <div class="steps-foot"><a class="more" href="pose.html">Voir la pose en 3D</a></div>
   </div>
 </section>
 
@@ -95,7 +95,7 @@ INDEX = f"""
         <li>Manche de 20 à 28 mm de diamètre</li>
         <li class="no">Pas pour les raclettes à étrier ou à manche sur le côté</li>
       </ul>
-      <p class="compat-tip">Pour vérifier, mesurez le diamètre du manche avec un mètre ou une règle : entre 2 et 2,8 cm, c'est compatible, sur une raclette à manche central de 35 à 45 cm.</p>
+      <p class="compat-tip">Pour vérifier, prenez un mètre ou une règle et mesurez la largeur du manche. Entre 2 et 2,8 cm, ça passe.</p>
       <div class="ctas"><a class="btn primary" href="compatibilite.html">Vérifier ma raclette</a></div>
     </div>
     <figure class="frame" data-reveal style="--d:120ms">
@@ -112,9 +112,9 @@ INDEX = f"""
     </div>
     <div class="range">
       <a class="model" data-reveal href="gamme.html#micro"><div class="frame"><img src="img/g_micro.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Duo Micro bleue"></div><span class="who">Sols fragiles</span><h3>Duo Micro</h3><div class="row"><span>Microfibre double face</span></div></a>
-      <a class="model" data-reveal href="gamme.html#pro"><div class="frame"><img src="img/g_pro.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Pro à bordure verte"></div><span class="who">Agents d'entretien</span><h3>Pro</h3><div class="row"><span>Lot de 4, 450 g/m²</span></div></a>
-      <a class="model" data-reveal href="gamme.html#dose"><div class="frame"><img src="img/g_dose.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Dose à couronne orangée"></div><span class="who">Lavage malin</span><h3>Dose</h3><div class="row"><span>Poche à pastille de savon</span></div></a>
-      <a class="model" data-reveal href="gamme.html#nature"><div class="frame"><img src="img/g_nature.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Nature en lin et chanvre écru"></div><span class="who">Zéro plastique</span><h3>Nature</h3><div class="row"><span>Lin et chanvre</span></div></a>
+      <a class="model" data-reveal href="gamme.html#pro"><div class="frame"><img src="img/g_pro.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Pro à bordure verte"></div><span class="who">Pour les pros</span><h3>Pro</h3><div class="row"><span>Lot de 4, 450 g/m²</span></div></a>
+      <a class="model" data-reveal href="gamme.html#dose"><div class="frame"><img src="img/g_dose.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Dose à couronne orangée"></div><span class="who">Avec du savon</span><h3>Dose</h3><div class="row"><span>Poche à pastille de savon</span></div></a>
+      <a class="model" data-reveal href="gamme.html#nature"><div class="frame"><img src="img/g_nature.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Nature en lin et chanvre écru"></div><span class="who">Sans plastique</span><h3>Nature</h3><div class="row"><span>Lin et chanvre</span></div></a>
     </div>
     <div class="ctas range-foot"><a class="btn ghost" href="#lancement">Être prévenu du lancement</a></div>
   </div>
@@ -125,7 +125,7 @@ INDEX = f"""
     <h2 id="h-story" class="sr">D'où vient NOMBRILL</h2>
     <p class="quote" data-reveal>Tout est parti d'une femme de ménage qui avait fait <em>un trou au milieu</em> de sa serpillière.</p>
     <div class="body" data-reveal style="--d:150ms">
-      <p>Elle y passait le manche, et la toile ne bougeait plus. Le tissu coupé s'effilochait à chaque lavage. NOMBRILL reprend son geste, avec un œillet bordé et un collier.</p>
+      <p>Elle y passait le manche, et la toile ne bougeait plus. Le tissu coupé s'effilochait à chaque lavage. NOMBRILL reprend son idée, avec un trou bordé et un collier pour tenir le tout.</p>
       <div class="ctas"><a class="btn primary" href="produit.html">Découvrir Classic</a></div>
     </div>
   </div>
@@ -222,7 +222,7 @@ PRODUIT = f"""
         <div class="acc">
           <details open><summary>Caractéristiques</summary><div class="body"><dl>
             <dt>Toile</dt><dd>60 × 50 cm, coins arrondis, bordure en biais</dd>
-            <dt>Matière</dt><dd>Coton gaufré nid d'abeille ; composition exacte indiquée au lancement</dd>
+            <dt>Matière</dt><dd>Coton gaufré nid d'abeille. La composition exacte sera donnée au lancement.</dd>
             <dt>Œillet</dt><dd>Ø 30 mm, ouvrable par 3 pressions en résine</dd>
             <dt>Couronne</dt><dd>Ø 80 mm, double épaisseur</dd>
             <dt>Collier</dt><dd>Silicone, une taille par diamètre de 20 à 28 mm</dd>
@@ -273,9 +273,9 @@ POSE = f"""
     </div>
     <ol class="steps pose-steps">
       <li class="step" data-reveal><div class="ill">{ILL_CLIP}</div><span class="n">01</span><h3>Clipser</h3><p>Ouvrez les trois pressions, glissez la toile autour du manche, refermez. Pas besoin de dévisser.</p></li>
-      <li class="step" data-reveal><div class="ill">{ILL_LOCK}</div><span class="n">02</span><h3>Bloquer</h3><p>Descendez le collier jusqu'à la raclette : la toile ne remonte plus le long du manche.</p></li>
+      <li class="step" data-reveal><div class="ill">{ILL_LOCK}</div><span class="n">02</span><h3>Bloquer</h3><p>Descendez le collier jusqu'à la raclette pour bloquer la toile.</p></li>
       <li class="step" data-reveal><div class="ill">{ILL_WRAP}</div><span class="n">03</span><h3>Rabattre</h3><p>Glissez les bords dans les deux fentes latérales pour couvrir la lame en caoutchouc.</p></li>
-      <li class="step" data-reveal><div class="ill">{ILL_WRING}</div><span class="n">04</span><h3>Essorer</h3><p>Dans le seau, bloquez la toile au fond et tournez le manche. Les mains restent sèches.</p></li>
+      <li class="step" data-reveal><div class="ill">{ILL_WRING}</div><span class="n">04</span><h3>Essorer</h3><p>Dans le seau, bloquez la toile au fond et tournez le manche. Pas besoin de toucher la toile mouillée.</p></li>
     </ol>
   </div>
 </section>
@@ -321,11 +321,11 @@ COMPAT = f"""
 
 MODELS = [
     ("classic", "flat", "Classic", "Disponible au lancement", "Foyers", "12,90 €", "Coton gaufré, 60 × 50 cm, pour le ménage de tous les jours.", True),
-    ("pack", "photo2", "Pack de démarrage", "Au lancement", "Pour bien démarrer", "29,90 €", "Le collier à la taille de votre manche et 3 toiles Classic : une en service, une au lavage, une d'avance. Ensuite, des recharges de 2 toiles.", False),
+    ("pack", "photo2", "Pack de démarrage", "Au lancement", "Pour bien démarrer", "29,90 €", "Le collier à la taille de votre manche et 3 toiles Classic, pour en avoir toujours une propre. Ensuite, des recharges de 2 toiles.", False),
     ("micro", "g_micro", "Duo Micro", "Plus tard", "Sols fragiles", "14,90 €", "Microfibre double face, 60 × 50 cm. On la retourne sur le manche sans l'enlever, pour le parquet vitrifié et le béton ciré.", False),
-    ("pro", "g_pro", "Pro", "Plus tard", "Agents d'entretien", "34,90 € les 4", "70 × 60 cm, 450 g/m², collier renforcé et bordure au code couleur d'hygiène, pour les raclettes jusqu'à 55 cm.", False),
-    ("dose", "g_dose", "Dose", "Plus tard", "Lavage malin", "12,90 €", "Une poche autour de l'œillet accueille une pastille de savon noir, qui se dilue pendant le lavage.", False),
-    ("nature", "g_nature", "Nature", "Plus tard", "Zéro plastique", "13,90 €", "Lin et chanvre non teints, collier en caoutchouc naturel, sans plastique dans la toile.", False),
+    ("pro", "g_pro", "Pro", "Plus tard", "Pour les pros", "34,90 € les 4", "70 × 60 cm, 450 g/m², collier renforcé et bordure au code couleur d'hygiène, pour les raclettes jusqu'à 55 cm.", False),
+    ("dose", "g_dose", "Dose", "Plus tard", "Avec du savon", "12,90 €", "Une poche autour de l'œillet accueille une pastille de savon noir, qui se dilue pendant le lavage.", False),
+    ("nature", "g_nature", "Nature", "Plus tard", "Sans plastique", "13,90 €", "Lin et chanvre non teints, collier en caoutchouc naturel, sans plastique dans la toile.", False),
 ]
 rows = ""
 for mid, img, name, tag, who, price, text, live in MODELS:
@@ -352,12 +352,12 @@ FAQ = [
     ("Faut-il démonter la raclette pour la poser ?", "Non. La toile s'ouvre par une fente fermée par trois pressions en résine : on l'ouvre, on la passe autour du manche et on referme. Cela marche aussi sur les manches fixes, rivetés ou télescopiques."),
     ("Comment choisir la taille du collier ?", "Le collier existe pour chaque diamètre de manche de 20 à 28 mm. Mesurez votre manche au pied à coulisse, ou faites-en le tour avec une ficelle et divisez la longueur par 3,14. La page <a href=\"compatibilite.html\">Compatibilité</a> donne la taille directement."),
     ("Ma raclette a deux branches, ça marche ?", "Non. Les raclettes à étrier et celles dont le manche est fixé sur le côté ne passent pas par le centre de la toile."),
-    ("Sur quels sols l'utiliser ?", "Tous les sols durs qu'on lave à l'eau : carrelage, lino et vinyle, tomettes. Pour le parquet vitrifié et le béton ciré, une microfibre bien essorée convient mieux : ce sera le modèle Duo Micro."),
+    ("Sur quels sols l'utiliser ?", "Tous les sols durs qu'on lave à l'eau : carrelage, lino et vinyle, tomettes. Pour le parquet vitrifié et le béton ciré, mieux vaut une microfibre bien essorée. Ce sera la Duo Micro."),
     ("Le manche ou la raclette sont-ils fournis ?", "Non. NOMBRILL est vendue seule, pour s'adapter à la raclette que vous avez déjà."),
     ("Comment laver la serpillière ?", "En machine à 60 °C maximum, pressions fermées pour qu'elles ne s'accrochent pas. Évitez l'eau de Javel pure et faites sécher à l'air libre."),
     ("Combien coûte la livraison ?", "Colissimo à domicile en France métropolitaine : <span data-ship='1'>5,49 €</span> pour une serpillière, <span data-ship='2'>7,59 €</span> pour deux, <span data-ship='3'>9,29 €</span> pour trois, <span data-ship='5'>9,59 €</span> jusqu'à cinq. Le total s'affiche dans le panier avant le paiement."),
     ("Comment renvoyer un article ?", "Vous avez 14 jours après réception pour changer d'avis. La marche à suivre est sur la page <a href=\"retractation.html\">Retours</a>."),
-    ("Quand sera-t-elle disponible ?", "Lancement prévu début 2027, après les tests du prototype. Classic sort en premier ; d'autres toiles sont en préparation. Pour être prévenu le jour de l'ouverture, laissez votre e-mail en bas de cette page."),
+    ("Quand sera-t-elle disponible ?", "Lancement prévu début 2027, après les tests du prototype. Classic sort en premier, les autres toiles suivront. Pour être prévenu le jour de l'ouverture, laissez votre e-mail en bas de cette page."),
 ]
 faq_html = "".join(f"<details><summary>{q}</summary><div class=\"body\"><p>{a}</p></div></details>" for q, a in FAQ)
 
