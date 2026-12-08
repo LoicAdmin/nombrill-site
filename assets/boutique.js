@@ -112,9 +112,9 @@ window.SHOP = {
     '<div class="r"><span>Sous-total</span><span id="t-sub">0,00 €</span></div>' +
     '<div class="r"><span id="t-ship-l">Livraison</span><span id="t-ship">–</span></div>' +
     '<div class="r big"><span>Total</span><span id="t-tot">0,00 €</span></div>' +
-    '<label><input type="checkbox" id="cgv-ok"><span>J\'accepte les <a href="cgv.html">conditions générales de vente</a>, droit de rétractation de 14 jours compris.</span></label>' +
-    '<a class="btn primary" id="pay" href="#" aria-disabled="true">Commander avec obligation de paiement</a>' +
-    '<p class="note" id="pay-off">La vente en ligne ouvre bientôt. Votre panier reste enregistré sur cet appareil. <a href="#lancement" data-close>Laissez votre e-mail</a> pour être prévenu le jour de l\'ouverture.</p>' +
+    '<label hidden><input type="checkbox" id="cgv-ok"><span>J\'accepte les <a href="cgv.html">conditions générales de vente</a>, droit de rétractation de 14 jours compris.</span></label>' +
+    '<a class="btn primary" id="pay" href="#" aria-disabled="true" hidden>Commander avec obligation de paiement</a>' +
+    '<p class="note" id="pay-off">Lancement prévu début 2027. Votre panier reste enregistré sur cet appareil. <a href="#lancement" data-close>Laissez votre e-mail</a> pour être prévenu le jour de l\'ouverture.</p>' +
     "</div></section>";
   document.body.appendChild(d);
 

@@ -16,13 +16,13 @@ INDEX = f"""
     <div class="hero-text">
       <span class="eyebrow">Serpillière pour raclette</span>
       <h1 id="h-hero" data-words>Elle se pose autour du manche, sans rien dévisser.</h1>
-      <p class="lead">Une toile percée au centre, fermée par trois pressions et bloquée par un collier. Elle reste sous la raclette du premier au dernier passage.</p>
+      <p class="lead">Une toile percée au centre, fermée par trois pressions et bloquée par un collier : elle est tenue au centre pour qu'elle reste sous la raclette.</p>
       <ul class="facts" aria-label="En bref">
         <li><b data-price="classic">12,90 €</b> prix de lancement visé</li>
         <li>Manches de <b>20 à 28 mm</b></li>
       </ul>
       <div class="ctas">
-        <a class="btn primary" href="produit.html">Choisir ma taille</a>
+        <a class="btn primary" href="produit.html">Trouver ma taille de manche</a>
         <a class="btn ghost" href="pose.html">Voir la pose</a>
       </div>
     </div>
@@ -32,15 +32,9 @@ INDEX = f"""
         <div class="poster" id="poster"><video class="photo" poster="img/photo.webp" width="768" height="576" autoplay muted loop playsinline preload="metadata" aria-label="Vidéo de présentation : NOMBRILL Classic posée sur une raclette, vue de face puis de trois quarts"><source src="img/presentation.mp4?v=2" type="video/mp4"><source src="img/presentation.webm?v=2" type="video/webm"></video></div>
         <p class="fallback" id="fallback" hidden></p>
       </div>
-      <a class="badge360" href="pose.html">Voir en 3D</a>
     </div>
   </div>
 </section>
-
-<div class="ticker" aria-hidden="true"><div class="track">
-  <span>Sans dévisser le manche</span><span>Lavable à 60 °C</span><span>Manches de 20 à 28 mm</span><span>Coton gaufré</span><span>Mains sèches à l'essorage</span>
-  <span>Sans dévisser le manche</span><span>Lavable à 60 °C</span><span>Manches de 20 à 28 mm</span><span>Coton gaufré</span><span>Mains sèches à l'essorage</span>
-</div></div>
 
 <section class="sec problem" aria-labelledby="h-problem">
   <div class="wrap split">
@@ -48,7 +42,7 @@ INDEX = f"""
       <span class="eyebrow">Le problème</span>
       <h2 id="h-problem">Une serpillière posée sur une raclette finit toujours à côté.</h2>
       <p>Rien ne la retient : au bout de trois allers-retours, elle a glissé, la lame frotte le sol à nu et il faut se baisser pour la remettre en place.</p>
-      <p>NOMBRILL règle ça par le centre. Le manche traverse la toile, et la toile ne peut plus partir.</p>
+      <p>NOMBRILL règle ça par le centre. Le manche traverse la toile, et la toile reste en place.</p>
     </div>
     <figure class="frame" data-reveal style="--d:120ms">
       <img src="img/glisse.webp" width="1400" height="1000" loading="lazy" alt="Une serpillière classique qui a glissé de sous une raclette et traîne au sol à côté de la lame">
@@ -63,9 +57,9 @@ INDEX = f"""
     </figure>
     <div class="txt" data-reveal style="--d:120ms">
       <span class="eyebrow">Le détail qui tient</span>
-      <h2 id="h-detail">Un œillet fait pour durer.</h2>
+      <h2 id="h-detail">Un œillet renforcé.</h2>
       <ul class="specs">
-        <li><b data-count="30" data-pre="Ø ">Ø 30</b><span><strong>Œillet ourlé</strong>Gainé de biais, il ne s'effiloche pas au lavage.</span></li>
+        <li><b data-count="30" data-pre="Ø ">Ø 30</b><span><strong>Œillet ourlé</strong>Œillet bordé de biais pour résister aux lavages.</span></li>
         <li><b data-count="80" data-pre="Ø ">Ø 80</b><span><strong>Couronne double épaisseur</strong>Elle répartit l'effort autour du manche.</span></li>
         <li><b data-count="3">3</b><span><strong>Pressions en résine</strong>La fente s'ouvre pour passer le manche, puis se referme.</span></li>
         <li><b>20-28</b><span><strong>Collier en silicone</strong>Une taille par diamètre de manche, en millimètres.</span></li>
@@ -101,6 +95,7 @@ INDEX = f"""
         <li>Manche de 20 à 28 mm de diamètre</li>
         <li class="no">Pas pour les raclettes à étrier ou à manche sur le côté</li>
       </ul>
+      <p class="compat-tip">Pour vérifier, mesurez le diamètre du manche avec un mètre ou une règle : entre 2 et 2,8 cm, c'est compatible, sur une raclette à manche central de 35 à 45 cm.</p>
       <div class="ctas"><a class="btn primary" href="compatibilite.html">Vérifier ma raclette</a></div>
     </div>
     <figure class="frame" data-reveal style="--d:120ms">
@@ -113,14 +108,15 @@ INDEX = f"""
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">Bientôt</span>
-      <h2 id="h-gamme">Quatre autres toiles suivront Classic.</h2>
+      <h2 id="h-gamme">D'autres toiles sont en préparation.</h2>
     </div>
     <div class="range">
-      <a class="model" data-reveal href="gamme.html#micro"><div class="frame"><img src="img/g_micro.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Duo Micro bleue"></div><span class="who">Sols fragiles</span><h3>Duo Micro</h3><div class="row"><span>Microfibre double face</span><b data-price="micro" data-unit>14,90 €</b></div></a>
-      <a class="model" data-reveal href="gamme.html#pro"><div class="frame"><img src="img/g_pro.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Pro à bordure verte"></div><span class="who">Agents d'entretien</span><h3>Pro</h3><div class="row"><span>Lot de 4, 450 g/m²</span><b data-price="pro" data-unit>34,90 €</b></div></a>
-      <a class="model" data-reveal href="gamme.html#dose"><div class="frame"><img src="img/g_dose.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Dose à couronne orangée"></div><span class="who">Lavage malin</span><h3>Dose</h3><div class="row"><span>Poche à pastille de savon</span><b data-price="dose" data-unit>12,90 €</b></div></a>
-      <a class="model" data-reveal href="gamme.html#nature"><div class="frame"><img src="img/g_nature.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Nature en lin et chanvre écru"></div><span class="who">Zéro plastique</span><h3>Nature</h3><div class="row"><span>Lin et chanvre</span><b data-price="nature" data-unit>13,90 €</b></div></a>
+      <a class="model" data-reveal href="gamme.html#micro"><div class="frame"><img src="img/g_micro.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Duo Micro bleue"></div><span class="who">Sols fragiles</span><h3>Duo Micro</h3><div class="row"><span>Microfibre double face</span></div></a>
+      <a class="model" data-reveal href="gamme.html#pro"><div class="frame"><img src="img/g_pro.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Pro à bordure verte"></div><span class="who">Agents d'entretien</span><h3>Pro</h3><div class="row"><span>Lot de 4, 450 g/m²</span></div></a>
+      <a class="model" data-reveal href="gamme.html#dose"><div class="frame"><img src="img/g_dose.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Dose à couronne orangée"></div><span class="who">Lavage malin</span><h3>Dose</h3><div class="row"><span>Poche à pastille de savon</span></div></a>
+      <a class="model" data-reveal href="gamme.html#nature"><div class="frame"><img src="img/g_nature.webp" width="900" height="700" loading="lazy" alt="Toile NOMBRILL Nature en lin et chanvre écru"></div><span class="who">Zéro plastique</span><h3>Nature</h3><div class="row"><span>Lin et chanvre</span></div></a>
     </div>
+    <div class="ctas range-foot"><a class="btn ghost" href="#lancement">Être prévenu du lancement</a></div>
   </div>
 </section>
 
@@ -129,8 +125,8 @@ INDEX = f"""
     <h2 id="h-story" class="sr">D'où vient NOMBRILL</h2>
     <p class="quote" data-reveal>Tout est parti d'une femme de ménage qui avait fait <em>un trou au milieu</em> de sa serpillière.</p>
     <div class="body" data-reveal style="--d:150ms">
-      <p>Elle y passait le manche, et la toile ne bougeait plus. Le tissu coupé s'effilochait à chaque lavage. NOMBRILL garde son geste et le rend solide.</p>
-      <div class="ctas"><a class="btn primary" href="produit.html">Découvrir Classic, <span data-price="classic">12,90 €</span></a></div>
+      <p>Elle y passait le manche, et la toile ne bougeait plus. Le tissu coupé s'effilochait à chaque lavage. NOMBRILL reprend son geste, avec un œillet bordé et un collier.</p>
+      <div class="ctas"><a class="btn primary" href="produit.html">Découvrir Classic</a></div>
     </div>
   </div>
 </section>
@@ -217,7 +213,7 @@ PRODUIT = f"""
           <div class="stepper"><button type="button" id="minus" aria-label="Une de moins">−</button><input id="qty" type="number" min="1" max="20" value="1" inputmode="numeric" aria-label="Quantité"><button type="button" id="plus" aria-label="Une de plus">+</button></div>
           <button type="button" class="btn primary" id="add">Ajouter au panier</button>
         </div>
-        <p class="soon" data-soon>La vente en ligne ouvre bientôt. <a href="#lancement">Être prévenu de l'ouverture</a></p>
+        <p class="soon" data-soon>Lancement prévu début 2027. <a href="#lancement">Être prévenu du lancement</a></p>
         <ul class="reassure">
           <li>Colissimo à domicile, <span data-ship="1">5,49 €</span> pour une serpillière</li>
           <li>14 jours pour changer d'avis</li>
@@ -233,7 +229,15 @@ PRODUIT = f"""
             <dt>Raclettes</dt><dd>35 à 45 cm, manche central vissé ou fixe</dd>
           </dl></div></details>
           <details><summary>Entretien</summary><div class="body"><p>Lavage en machine à 60 °C, pressions fermées. Pas d'eau de Javel pure. Séchage à l'air libre : rangée humide, la toile prend une odeur.</p></div></details>
-          <details><summary>Sécurité et fabricant</summary><div class="body"><p>Les pressions et le collier sont de petites pièces : rangez la serpillière hors de portée des jeunes enfants. N'utilisez pas d'eau de Javel pure, qui abîme la toile et le collier.</p><p>Fabricant : NOMBRILL, Loïc Martinot, entrepreneur individuel, 13 rue de Senlis, 59176 Masny, France, <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>. Chaque serpillière porte une étiquette avec sa composition et son numéro de lot.</p></div></details>
+          <details open><summary>Sécurité et fabricant</summary><div class="body"><ul>
+            <li>Fabricant : Loïc Martinot EI, NOMBRILL, 13 rue de Senlis, 59176 Masny, France, <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>.</li>
+            <li>Référence : NBR-CL-6050. Le numéro de lot est imprimé sur l'étiquette cousue.</li>
+            <li>Tenir hors de portée des jeunes enfants : contient de petites pièces (pressions, collier).</li>
+            <li>Laissez sécher le sol avant de marcher dessus.</li>
+            <li>Avec un produit de nettoyage, suivez les consignes de son fabricant, puis rincez la toile.</li>
+            <li>N'utilisez plus la toile si une pression ou le collier est abîmé.</li>
+            <li>Entretien : lavage en machine 60 °C maximum, pressions fermées ; pas d'eau de Javel pure ; séchage à l'air, pas de sèche-linge (à confirmer après les tests du prototype).</li>
+          </ul></div></details>
           <details><summary>Livraison et retours</summary><div class="body"><p>Colissimo à domicile en France métropolitaine : <span data-ship="1">5,49 €</span> pour une serpillière, <span data-ship="2">7,59 €</span> pour deux, <span data-ship="3">9,29 €</span> pour trois. Le total s'affiche dans le panier avant le paiement.</p><p>Vous avez 14 jours après réception pour vous rétracter. <a href="retractation.html">Comment faire</a></p></div></details>
         </div>
       </div>
@@ -282,7 +286,7 @@ COMPAT = f"""
   <div class="wrap">
     {crumbs("Compatibilité")}
     <h1 id="h-compat">Elle va sur votre raclette ?</h1>
-    <p>Décrivez votre raclette : la réponse donne le modèle et la taille du collier. Pour le diamètre, mesurez le manche au pied à coulisse, ou faites-en le tour avec une ficelle et divisez par 3,14.</p>
+    <p>Décrivez votre raclette : la réponse donne le modèle et la taille du collier. Le plus simple : mesurez le diamètre du manche avec un mètre ou une règle. Entre 2 et 2,8 cm, c'est compatible, sur une raclette à manche central de 35 à 45 cm. Pour une mesure plus fine, utilisez un pied à coulisse, ou faites le tour du manche avec une ficelle et divisez par 3,14.</p>
   </div>
 </section>
 <section style="padding-bottom:112px">
@@ -317,7 +321,7 @@ COMPAT = f"""
 
 MODELS = [
     ("classic", "flat", "Classic", "Disponible au lancement", "Foyers", "12,90 €", "Coton gaufré, 60 × 50 cm, pour le ménage de tous les jours.", True),
-    ("pack", "photo2", "Pack de démarrage", "Au lancement", "Pour bien démarrer", "29,90 €", "Le collier à la taille de votre manche et 3 toiles Classic : une en service, une au lavage, une d'avance. Ensuite, des recharges de 2 toiles à 17,90 €.", False),
+    ("pack", "photo2", "Pack de démarrage", "Au lancement", "Pour bien démarrer", "29,90 €", "Le collier à la taille de votre manche et 3 toiles Classic : une en service, une au lavage, une d'avance. Ensuite, des recharges de 2 toiles.", False),
     ("micro", "g_micro", "Duo Micro", "Plus tard", "Sols fragiles", "14,90 €", "Microfibre double face, 60 × 50 cm. On la retourne sur le manche sans l'enlever, pour le parquet vitrifié et le béton ciré.", False),
     ("pro", "g_pro", "Pro", "Plus tard", "Agents d'entretien", "34,90 € les 4", "70 × 60 cm, 450 g/m², collier renforcé et bordure au code couleur d'hygiène, pour les raclettes jusqu'à 55 cm.", False),
     ("dose", "g_dose", "Dose", "Plus tard", "Lavage malin", "12,90 €", "Une poche autour de l'œillet accueille une pastille de savon noir, qui se dilue pendant le lavage.", False),
@@ -325,10 +329,12 @@ MODELS = [
 ]
 rows = ""
 for mid, img, name, tag, who, price, text, live in MODELS:
-    act = '<a class="btn primary" href="produit.html">Choisir ma taille</a>' if live else ""
+    act = '<a class="btn primary" href="produit.html">Trouver ma taille de manche</a>' if live else ""
+    prix = (f'<div class="price"><span data-price="{mid}" data-unit>{price}</span> <small>prix visé</small></div>'
+            if mid in ("classic", "pack") else "")
     rows += f"""<article class="model-row{' live' if live else ''}" id="{mid}" data-reveal>
       <div class="frame"><img src="img/{img}.webp" width="900" height="700" loading="lazy" alt="NOMBRILL {name}"></div>
-      <div class="info"><span class="tag" data-status="{mid}">{tag}</span><span class="eyebrow">{who}</span><h2>{name}</h2><p data-desc="{mid}">{text}</p><div class="price"><span data-price="{mid}" data-unit>{price}</span> <small>prix visé</small></div><p class="stock" data-stock="{mid}" hidden></p>{act}</div>
+      <div class="info"><span class="tag" data-status="{mid}">{tag}</span><span class="eyebrow">{who}</span><h2>{name}</h2><p data-desc="{mid}">{text}</p>{prix}<p class="stock" data-stock="{mid}" hidden></p>{act}</div>
     </article>"""
 
 GAMME = f"""
@@ -336,7 +342,7 @@ GAMME = f"""
   <div class="wrap">
     {crumbs("La gamme")}
     <h1 id="h-gamme">Cinq toiles, un même œillet.</h1>
-    <p>Classic sort en premier. Les autres suivront après les tests du prototype ; elles gardent toutes l'œillet, les pressions et le collier.</p>
+    <p>Classic sort en premier, lancement prévu début 2027. D'autres toiles sont en préparation : elles gardent toutes l'œillet, les pressions et le collier. <a href="#lancement">Être prévenu du lancement</a></p>
   </div>
 </section>
 <section style="padding-bottom:112px"><div class="wrap models">{rows}</div></section>
@@ -348,10 +354,10 @@ FAQ = [
     ("Ma raclette a deux branches, ça marche ?", "Non. Les raclettes à étrier et celles dont le manche est fixé sur le côté ne passent pas par le centre de la toile."),
     ("Sur quels sols l'utiliser ?", "Tous les sols durs qu'on lave à l'eau : carrelage, lino et vinyle, tomettes. Pour le parquet vitrifié et le béton ciré, une microfibre bien essorée convient mieux : ce sera le modèle Duo Micro."),
     ("Le manche ou la raclette sont-ils fournis ?", "Non. NOMBRILL est vendue seule, pour s'adapter à la raclette que vous avez déjà."),
-    ("Comment laver la serpillière ?", "En machine à 60 °C, pressions fermées pour qu'elles ne s'accrochent pas. Évitez l'eau de Javel pure et faites sécher à l'air libre."),
+    ("Comment laver la serpillière ?", "En machine à 60 °C maximum, pressions fermées pour qu'elles ne s'accrochent pas. Évitez l'eau de Javel pure et faites sécher à l'air libre."),
     ("Combien coûte la livraison ?", "Colissimo à domicile en France métropolitaine : <span data-ship='1'>5,49 €</span> pour une serpillière, <span data-ship='2'>7,59 €</span> pour deux, <span data-ship='3'>9,29 €</span> pour trois, <span data-ship='5'>9,59 €</span> jusqu'à cinq. Le total s'affiche dans le panier avant le paiement."),
     ("Comment renvoyer un article ?", "Vous avez 14 jours après réception pour changer d'avis. La marche à suivre est sur la page <a href=\"retractation.html\">Retours</a>."),
-    ("Quand sera-t-elle disponible ?", "Classic sort en premier, à la fin des tests du prototype ; les autres modèles suivront. Pour être prévenu le jour de l'ouverture, laissez votre e-mail en bas de cette page."),
+    ("Quand sera-t-elle disponible ?", "Lancement prévu début 2027, après les tests du prototype. Classic sort en premier ; d'autres toiles sont en préparation. Pour être prévenu le jour de l'ouverture, laissez votre e-mail en bas de cette page."),
 ]
 faq_html = "".join(f"<details><summary>{q}</summary><div class=\"body\"><p>{a}</p></div></details>" for q, a in FAQ)
 
@@ -361,6 +367,18 @@ AIDE = f"""
     {crumbs("Aide")}
     <h1 id="h-aide">Questions fréquentes</h1>
     <p>Pose, compatibilité, entretien, livraison.</p>
+  </div>
+</section>
+<section class="faq-short" aria-labelledby="h-bref">
+  <div class="wrap">
+    <h2 id="h-bref">En bref</h2>
+    <dl>
+      <dt>Quelle raclette ?</dt><dd>Une raclette à manche central, vissé ou fixe, de 35 à 45 cm de large. Pas les raclettes à étrier ni à manche sur le côté.</dd>
+      <dt>Quel manche ?</dt><dd>Mesurez son diamètre avec un mètre ou une règle : entre 2 et 2,8 cm, c'est compatible. <a href="compatibilite.html">Trouver ma taille de manche</a></dd>
+      <dt>Lavage ?</dt><dd>En machine, 60 °C maximum, pressions fermées. Séchage à l'air libre.</dd>
+      <dt>Livraison ?</dt><dd>Colissimo à domicile, en France métropolitaine. Le prix s'affiche dans le panier avant le paiement.</dd>
+      <dt>Quand ouvre la vente ?</dt><dd>Lancement prévu début 2027. <a href="#lancement">Être prévenu du lancement</a></dd>
+    </dl>
   </div>
 </section>
 <section style="padding-bottom:112px">
@@ -383,7 +401,7 @@ def legal(fid, label, h1, inner):
 
 CGV = legal("cgv", "Conditions de vente", "Conditions générales de vente", """
 <p class="warn">La vente en ligne n'est pas encore ouverte. Ces conditions s'appliqueront à partir de l'ouverture de la boutique et seront complétées à cette date.</p>
-<h2>1. Vendeur</h2><p>Loïc Martinot, entrepreneur individuel (EI) au régime micro-entrepreneur, nom commercial NOMBRILL, immatriculation au registre national des entreprises en cours, adresse : 13 rue de Senlis, 59176 Masny. Contact : <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>.</p>
+<h2>1. Vendeur</h2><p>Loïc Martinot, entrepreneur individuel (EI) au régime micro-entrepreneur, nom commercial NOMBRILL, immatriculé au registre national des entreprises et au registre du commerce et des sociétés : 132 616 491 R.C.S. Douai, SIRET 132 616 491 00016, adresse : 13 rue de Senlis, 59176 Masny. Contact : <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>.</p>
 <h2>2. Produits</h2><p>Les produits vendus sont les serpillières NOMBRILL décrites sur ce site, vendues sans manche ni raclette. Le client choisit la taille du collier selon le diamètre de son manche.</p>
 <h2>3. Prix</h2><p>Les prix sont indiqués en euros. TVA non applicable, article 293 B du CGI (franchise en base de TVA). Les frais de livraison s'ajoutent selon le nombre d'articles et sont indiqués dans le panier, avant la commande.</p>
 <h2>4. Commande</h2><p>La commande est passée par le panier, après acceptation des présentes conditions, puis validée sur la page de paiement. Un e-mail de confirmation récapitule la commande.</p>
@@ -391,23 +409,24 @@ CGV = legal("cgv", "Conditions de vente", "Conditions générales de vente", """
 <h2>6. Livraison</h2><p>Livraison en France métropolitaine par Colissimo, à domicile, sous 2 à 4 jours ouvrés après le paiement. En cas de retard, le client peut résoudre la vente dans les conditions prévues par le Code de la consommation.</p>
 <h2>7. Droit de rétractation</h2><p>Le client dispose de 14 jours à compter de la réception pour se rétracter, sans avoir à se justifier. Les frais de retour sont à sa charge. Le remboursement intervient dans les 14 jours suivant la rétractation, par le même moyen de paiement. Un produit lavé ou utilisé au-delà de ce qui est nécessaire pour l'essayer peut faire l'objet d'une déduction.</p>
 <h2>8. Garanties</h2><p>Les produits bénéficient de la garantie légale de conformité de 2 ans et de la garantie contre les vices cachés.</p>
-<h2>9. Médiation</h2><p>En cas de litige, le client peut recourir gratuitement au médiateur de la consommation, dont les coordonnées seront indiquées ici à l'ouverture de la vente.</p>
+<h2>9. Réclamations et médiation</h2><p>Toute réclamation est d'abord adressée par écrit à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>. Conformément aux dispositions du Code de la consommation concernant « le processus de médiation des litiges de la consommation », après nous avoir sollicités et à défaut de réponse vous satisfaisant, vous avez la possibilité de recourir gratuitement à une procédure de médiation de la consommation auprès de : CM2C, 49 rue de Ponthieu, 75008 Paris. Tél. : 01 89 47 00 14. Site internet : <a href="https://www.cm2c.net/declarer-un-litige.php">https://www.cm2c.net/declarer-un-litige.php</a>. Mail : <a href="mailto:litiges@cm2c.net">litiges@cm2c.net</a>.</p>
 <h2>10. Données personnelles</h2><p>Voir la page <a href="confidentialite.html">Données personnelles</a>.</p>
 <h2>11. Emballages</h2><p>Le numéro d'identifiant unique REP des emballages sera indiqué ici à l'ouverture de la vente.</p>
 <h2>12. Droit applicable</h2><p>Droit français.</p>
 """)
 
 MENTIONS = legal("mentions", "Mentions légales", "Mentions légales", """
-<h2>Éditeur</h2><p>Loïc Martinot, entrepreneur individuel (EI), nom commercial NOMBRILL, 13 rue de Senlis, 59176 Masny. Immatriculation au registre national des entreprises en cours. TVA non applicable, article 293 B du CGI. Contact : <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>. Directeur de la publication : Loïc Martinot.</p>
+<h2>Éditeur</h2><p>Loïc Martinot, entrepreneur individuel (EI), nom commercial NOMBRILL, 13 rue de Senlis, 59176 Masny. Immatriculé au registre national des entreprises et au registre du commerce et des sociétés : 132 616 491 R.C.S. Douai, SIRET 132 616 491 00016. TVA non applicable, article 293 B du CGI. Contact : <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>. Directeur de la publication : Loïc Martinot.</p>
 <h2>Hébergement</h2><p>Netlify, Inc., 2325 3rd Street, Suite 296, San Francisco, CA 94107, États-Unis, <a href="https://www.netlify.com">netlify.com</a>.</p>
 <h2>Contact</h2><p><a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a></p>
-<h2>Propriété intellectuelle</h2><p>Le modèle NOMBRILL est déposé à l'INPI (dépôt de dessin et modèle n° 20264220 du 8 novembre 2026). Toute reproduction du produit est interdite sans autorisation.</p>
+<h2>Médiateur de la consommation</h2><p>Conformément aux dispositions du Code de la consommation concernant « le processus de médiation des litiges de la consommation », après nous avoir sollicités et à défaut de réponse vous satisfaisant, vous avez la possibilité de recourir gratuitement à une procédure de médiation de la consommation auprès de : CM2C, 49 rue de Ponthieu, 75008 Paris. Tél. : 01 89 47 00 14. Site internet : <a href="https://www.cm2c.net/declarer-un-litige.php">https://www.cm2c.net/declarer-un-litige.php</a>. Mail : <a href="mailto:litiges@cm2c.net">litiges@cm2c.net</a>.</p>
+<h2>Propriété intellectuelle</h2><p>La marque NOMBRILL (demande de marque déposée à l'INPI le 3 décembre 2026, n° 5327897), les textes, les images et le modèle de serpillière (dessin et modèle déposé à l'INPI le 8 novembre 2026, n° 20264220, enregistré et publié au BOPI n° 2026/25 du 4 décembre 2026) sont protégés. Toute reproduction sans accord est interdite.</p>
 <h2>Images</h2><p>Les images du produit sont des rendus 3D et des visuels de présentation du prototype NOMBRILL Classic, créés par ordinateur. Le produit livré peut présenter de légères différences.</p>
 """)
 
 CONFID = legal("donnees", "Données personnelles", "Données personnelles", """
 <p>Responsable du traitement : Loïc Martinot, EI NOMBRILL, 13 rue de Senlis, 59176 Masny.</p>
-<p>Ce site ne dépose pas de cookie publicitaire ni de mesure d'audience. Le panier est enregistré uniquement dans votre navigateur.</p>
+<h2>Cookies et stockage dans le navigateur</h2><p>Le site ne dépose aucun cookie de mesure d'audience, de publicité ou de réseau social. Le contenu du panier et une copie temporaire des textes du site sont gardés dans votre navigateur (stockage local et stockage de session), uniquement pour faire fonctionner le site. Ces éléments ne demandent pas de consentement, et vous pouvez les effacer à tout moment dans les réglages de votre navigateur. Les polices et les scripts sont hébergés sur le site, sans appel à un service tiers.</p>
 <h2>Inscription au lancement</h2><p>Si vous laissez votre e-mail dans le formulaire « Prévenez-moi du lancement », il sert uniquement à vous envoyer un message le jour de l'ouverture de la boutique. Il est enregistré par notre hébergeur Netlify (États-Unis, encadré par les clauses contractuelles types de la Commission européenne), n'est jamais vendu ni transmis, et il est supprimé au plus tard 3 mois après l'ouverture. Base légale : votre consentement, que vous pouvez retirer à tout moment par simple e-mail.</p>
 <h2>Commandes</h2><p>À l'ouverture de la vente, les données de commande (nom, adresse, e-mail) serviront à traiter le paiement et la livraison, et seront conservées pendant la durée légale.</p>
 <p>Vous pouvez accéder à vos données, les faire rectifier ou supprimer en écrivant à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>. Vous pouvez aussi saisir la CNIL.</p>
@@ -437,7 +456,7 @@ PAGES = [
       "desc": "NOMBRILL Classic : serpillière pour raclette en coton gaufré, 60 × 50 cm, avec œillet central, fente à pressions et collier de 20 à 28 mm."}),
     ("pose.html", "La pose de NOMBRILL en quatre gestes", POSE,
      {"scripts": '<script src="assets/viewer3d.js?v=20261108c"></script>',
-      "desc": "Clipser, bloquer, rabattre, essorer : la pose de NOMBRILL en 3D, sans dévisser le manche."}),
+      "desc": "Clipser, bloquer, rabattre, essorer : la pose de NOMBRILL en 3D, autour du manche de la raclette."}),
     ("compatibilite.html", "Compatibilité de NOMBRILL avec votre raclette", COMPAT,
      {"scripts": '<script src="assets/compat.js"></script>',
       "desc": "Vérifiez si NOMBRILL va sur votre raclette et quelle taille de collier choisir."}),

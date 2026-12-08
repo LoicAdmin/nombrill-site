@@ -1,5 +1,5 @@
 /* NOMBRILL : vue 3D et démonstration des quatre gestes (page La pose).
-   three.js r128 est chargé depuis cdnjs et jsDelivr au premier clic. */
+   three.js r128 (assets/vendor, copie exacte des fichiers officiels) est chargé depuis le site au premier clic. */
 (function () {
   "use strict";
   var MODEL = { cloth: "#EFE7D3", waffle: "#E3D8C0", border: "#1F4A35", ring: "#F2C230" };
@@ -24,9 +24,9 @@
     if (!loaded) {
       var lb = document.getElementById("load3d");
       if (lb) lb.textContent = "Chargement…";
-      loaded = loadScript("https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js", "sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu")
+      loaded = loadScript("assets/vendor/three.min.js", "sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu")
         .then(function () {
-          return loadScript("https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js", "sha384-wagZhIFgY4hD+7awjQjR4e2E294y6J2HSnd8eTNc15ZubTeQeVRZwhQJ+W6hnBsf");
+          return loadScript("assets/vendor/OrbitControls.js", "sha384-wagZhIFgY4hD+7awjQjR4e2E294y6J2HSnd8eTNc15ZubTeQeVRZwhQJ+W6hnBsf");
         })
         .then(function () {
           start3D();

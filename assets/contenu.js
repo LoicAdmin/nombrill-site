@@ -18,7 +18,7 @@ window.NBR_DEFAUT = {
     nature: { nom: "Nature", who: "Zéro plastique", statut: "bientot", prix: 1390, unite: "", stock: null, description: "Lin et chanvre non teints, collier en caoutchouc naturel, sans plastique dans la toile.", ordre: 5 },
   },
   site: {
-    bandeau: { actif: true, texte: "Lancement en préparation : laissez votre e-mail en bas de page pour être prévenu de l'ouverture." },
+    bandeau: { actif: true, texte: "Lancement prévu début 2027 : laissez votre e-mail en bas de page pour être prévenu de l'ouverture." },
     livraison: [549, 759, 929, 959, 1119, 1739],
   },
 };

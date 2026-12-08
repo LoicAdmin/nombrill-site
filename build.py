@@ -21,8 +21,8 @@ CART = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width
 MENU = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" '
         'aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>')
 
-DESC_DEFAULT = ("NOMBRILL, la serpillière pour raclette qui se pose autour du manche sans rien dévisser "
-                "et reste en place grâce à son œillet central et à son collier.")
+DESC_DEFAULT = ("NOMBRILL, la serpillière pour raclette qui se pose autour du manche, "
+                "tenue au centre par son œillet et son collier.")
 
 
 NOINDEX = ("admin.html", "merci.html", "404.html")
@@ -42,11 +42,8 @@ def head(title, desc, fname="index.html"):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Instrument+Sans:wght@400..700&amp;display=swap">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=20261208">
 <script>document.documentElement.classList.add("js")</script>
 {seo}"""
 
@@ -64,7 +61,7 @@ def header(current):
     <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Ouvrir le menu">{MENU}</button>
   </div>
 </header>
-<nav class="mobile-nav" id="mobile-nav" aria-label="Menu">{mlinks}<a class="btn primary" href="produit.html">Acheter NOMBRILL Classic</a></nav>"""
+<nav class="mobile-nav" id="mobile-nav" aria-label="Menu">{mlinks}<a class="btn primary" href="#lancement">Être prévenu du lancement</a></nav>"""
 
 
 FOOTER = """<footer>
@@ -72,7 +69,7 @@ FOOTER = """<footer>
     <section class="launch" id="lancement" aria-labelledby="lancement-t">
       <div>
         <h2 id="lancement-t">Prévenez-moi du lancement</h2>
-        <p>La vente ouvre dans quelques semaines. Laissez votre e-mail : vous recevrez un seul message, le jour de l'ouverture.</p>
+        <p>Lancement prévu début 2027. Laissez votre e-mail : vous recevrez un seul message, le jour de l'ouverture.</p>
       </div>
       <form name="lancement" method="POST" action="/" data-netlify="true" netlify-honeypot="site-web" data-launch>
         <input type="hidden" name="form-name" value="lancement">
@@ -86,10 +83,10 @@ FOOTER = """<footer>
     <div class="grid">
       <div>
         <a class="logo" href="index.html">""" + LOGO + """NOMBRILL</a>
-        <p class="tag">La serpillière pour raclette qui tient par le centre. Lancement prévu fin 2026 : les prix affichés sont les prix de lancement.</p>
+        <p class="tag">La serpillière pour raclette qui tient par le centre. Lancement prévu début 2027 : les prix affichés sont les prix de lancement visés.</p>
       </div>
       <div><h2>Produit</h2><ul><li><a href="produit.html">NOMBRILL Classic</a></li><li><a href="gamme.html">La gamme</a></li><li><a href="pose.html">La pose</a></li></ul></div>
-      <div><h2>Aide</h2><ul><li><a href="compatibilite.html">Compatibilité</a></li><li><a href="aide.html">Questions fréquentes</a></li><li><a href="conseils.html">Conseils</a></li><li><a href="retractation.html">Retours</a></li></ul></div>
+      <div><h2>Aide</h2><ul><li><a href="compatibilite.html">Compatibilité</a></li><li><a href="aide.html">Questions fréquentes</a></li><li><a href="conseils.html">Conseils</a></li><li><a href="retractation.html">Retours</a></li><li><a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a></li></ul></div>
       <div><h2>Informations</h2><ul><li><a href="cgv.html">Conditions de vente</a></li><li><a href="mentions.html">Mentions légales</a></li><li><a href="confidentialite.html">Données personnelles</a></li></ul></div>
     </div>
     <div class="legal"><span>© 2026 NOMBRILL</span><span>Images : rendus 3D et visuels de présentation du prototype, créés par ordinateur</span><span>Modèle déposé, INPI n° 20264220</span></div>
