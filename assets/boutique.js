@@ -13,12 +13,13 @@ window.SHOP = {
   shipping: {
     label: "Colissimo à domicile",
     tiers: [
-      { upTo: 1, price: 549 },
-      { upTo: 2, price: 759 },
-      { upTo: 3, price: 929 },
-      { upTo: 5, price: 959 },
-      { upTo: 10, price: 1119 },
-      { upTo: 25, price: 1739 },
+      // forfait de 5,90 € par commande, décidé le 3/12/2026
+      { upTo: 1, price: 590 },
+      { upTo: 2, price: 590 },
+      { upTo: 3, price: 590 },
+      { upTo: 5, price: 590 },
+      { upTo: 10, price: 590 },
+      { upTo: 25, price: 590 },
     ],
   },
   maxItems: 25,

@@ -215,7 +215,7 @@ PRODUIT = f"""
         </div>
         <p class="soon" data-soon>Lancement prévu début 2027. <a href="#lancement">Être prévenu du lancement</a></p>
         <ul class="reassure">
-          <li>Colissimo à domicile, <span data-ship="1">5,49 €</span> pour une serpillière</li>
+          <li>Colissimo à domicile, <span data-ship="1">5,90 €</span> par commande</li>
           <li>14 jours pour changer d'avis</li>
           <li>Garantie légale de conformité de 2 ans</li>
         </ul>
@@ -238,7 +238,7 @@ PRODUIT = f"""
             <li>N'utilisez plus la toile si une pression ou le collier est abîmé.</li>
             <li>Entretien : lavage en machine 60 °C maximum, pressions fermées. Pas d'eau de Javel pure. Séchage à l'air, pas de sèche-linge.</li>
           </ul></div></details>
-          <details><summary>Livraison et retours</summary><div class="body"><p>Colissimo à domicile en France métropolitaine : <span data-ship="1">5,49 €</span> pour une serpillière, <span data-ship="2">7,59 €</span> pour deux, <span data-ship="3">9,29 €</span> pour trois. Le total s'affiche dans le panier avant le paiement.</p><p>Vous avez 14 jours après réception pour vous rétracter. <a href="retractation.html">Comment faire</a></p></div></details>
+          <details><summary>Livraison et retours</summary><div class="body"><p>Colissimo à domicile en France métropolitaine : <span data-ship="1">5,90 €</span> par commande, quel que soit le nombre de serpillières. Le total s'affiche dans le panier avant le paiement.</p><p>Vous avez 14 jours après réception pour vous rétracter. <a href="retractation.html">Comment faire</a></p></div></details>
         </div>
       </div>
     </div>
@@ -350,12 +350,12 @@ GAMME = f"""
 
 FAQ = [
     ("Faut-il démonter la raclette pour la poser ?", "Non. La toile s'ouvre par une fente fermée par trois pressions en résine : on l'ouvre, on la passe autour du manche et on referme. Cela marche aussi sur les manches fixes, rivetés ou télescopiques."),
-    ("Comment choisir la taille du collier ?", "Le collier existe pour chaque diamètre de manche de 20 à 28 mm. Mesurez votre manche au pied à coulisse, ou faites-en le tour avec une ficelle et divisez la longueur par 3,14. La page <a href=\"compatibilite.html\">Compatibilité</a> donne la taille directement."),
+    ("Comment choisir la taille du collier ?", "Le collier existe pour chaque diamètre de manche de 20 à 28 mm. Mesurez la largeur du manche avec un mètre ou une règle. Pour plus de précision, utilisez un pied à coulisse, ou faites le tour du manche avec une ficelle et divisez la longueur par 3,14. La page <a href=\"compatibilite.html\">Compatibilité</a> donne la taille directement."),
     ("Ma raclette a deux branches, ça marche ?", "Non. Les raclettes à étrier et celles dont le manche est fixé sur le côté ne passent pas par le centre de la toile."),
     ("Sur quels sols l'utiliser ?", "Tous les sols durs qu'on lave à l'eau : carrelage, lino et vinyle, tomettes. Pour le parquet vitrifié et le béton ciré, mieux vaut une microfibre bien essorée. Ce sera la Duo Micro."),
     ("Le manche ou la raclette sont-ils fournis ?", "Non. NOMBRILL est vendue seule, pour s'adapter à la raclette que vous avez déjà."),
     ("Comment laver la serpillière ?", "En machine à 60 °C maximum, pressions fermées pour qu'elles ne s'accrochent pas. Évitez l'eau de Javel pure et faites sécher à l'air libre."),
-    ("Combien coûte la livraison ?", "Colissimo à domicile en France métropolitaine : <span data-ship='1'>5,49 €</span> pour une serpillière, <span data-ship='2'>7,59 €</span> pour deux, <span data-ship='3'>9,29 €</span> pour trois, <span data-ship='5'>9,59 €</span> jusqu'à cinq. Le total s'affiche dans le panier avant le paiement."),
+    ("Combien coûte la livraison ?", "Colissimo à domicile en France métropolitaine : <span data-ship='1'>5,90 €</span> par commande, quel que soit le nombre de serpillières. Le total s'affiche dans le panier avant le paiement."),
     ("Comment renvoyer un article ?", "Vous avez 14 jours après réception pour changer d'avis. La marche à suivre est sur la page <a href=\"retractation.html\">Retours</a>."),
     ("Quand sera-t-elle disponible ?", "Lancement prévu début 2027, après les tests du prototype. Classic sort en premier, les autres toiles suivront. Pour être prévenu le jour de l'ouverture, laissez votre e-mail en bas de cette page."),
 ]
@@ -376,7 +376,7 @@ AIDE = f"""
       <dt>Quelle raclette ?</dt><dd>Une raclette à manche central, vissé ou fixe, de 35 à 45 cm de large. Pas les raclettes à étrier ni à manche sur le côté.</dd>
       <dt>Quel manche ?</dt><dd>Mesurez son diamètre avec un mètre ou une règle : entre 2 et 2,8 cm, c'est compatible. <a href="compatibilite.html">Trouver ma taille de manche</a></dd>
       <dt>Lavage ?</dt><dd>En machine, 60 °C maximum, pressions fermées. Séchage à l'air libre.</dd>
-      <dt>Livraison ?</dt><dd>Colissimo à domicile, en France métropolitaine. Le prix s'affiche dans le panier avant le paiement.</dd>
+      <dt>Livraison ?</dt><dd>Colissimo à domicile, en France métropolitaine, <span data-ship="1">5,90 €</span> par commande.</dd>
       <dt>Quand ouvre la vente ?</dt><dd>Lancement prévu début 2027. <a href="#lancement">Être prévenu du lancement</a></dd>
     </dl>
   </div>
@@ -455,14 +455,14 @@ PAGES = [
     ("produit.html", "NOMBRILL Classic, serpillière pour raclette 60 × 50 cm", PRODUIT,
      {"scripts": '<script src="assets/produit.js"></script>',
       "desc": "NOMBRILL Classic : serpillière pour raclette en coton gaufré, 60 × 50 cm, avec œillet central, fente à pressions et collier de 20 à 28 mm."}),
-    ("pose.html", "La pose de NOMBRILL en quatre gestes", POSE,
+    ("pose.html", "Poser une serpillière sur une raclette en quatre gestes, NOMBRILL", POSE,
      {"scripts": '<script src="assets/viewer3d.js?v=20261108c"></script>',
-      "desc": "Clipser, bloquer, rabattre, essorer : la pose de NOMBRILL en 3D, autour du manche de la raclette."}),
-    ("compatibilite.html", "Compatibilité de NOMBRILL avec votre raclette", COMPAT,
+      "desc": "Comment poser la serpillière NOMBRILL sur une raclette : clipser, bloquer, rabattre, essorer. Démonstration en 3D."}),
+    ("compatibilite.html", "Quelle serpillière pour ma raclette ? Compatibilité et taille du manche, NOMBRILL", COMPAT,
      {"scripts": '<script src="assets/compat.js"></script>',
-      "desc": "Vérifiez si NOMBRILL va sur votre raclette et quelle taille de collier choisir."}),
-    ("gamme.html", "La gamme NOMBRILL", GAMME, {"desc": "Classic, Duo Micro, Pro, Dose et Nature : les toiles NOMBRILL."}),
-    ("aide.html", "Aide et questions fréquentes, NOMBRILL", AIDE, {"desc": "Pose, compatibilité, entretien et livraison de NOMBRILL."}),
+      "desc": "Vérifiez si NOMBRILL va sur votre raclette : raclette à manche central de 35 à 45 cm, manche de 2 à 2,8 cm de diamètre. Trouvez la taille du collier."}),
+    ("gamme.html", "Serpillières pour raclette NOMBRILL : Classic et les toiles à venir", GAMME, {"desc": "Les serpillières pour raclette NOMBRILL : Classic en coton gaufré au lancement, puis Duo Micro, Pro, Dose et Nature."}),
+    ("aide.html", "Questions fréquentes sur la serpillière pour raclette NOMBRILL", AIDE, {"desc": "Quelle raclette, quel manche, lavage, livraison et date de lancement : les réponses sur la serpillière pour raclette NOMBRILL."}),
     ("cgv.html", "Conditions générales de vente, NOMBRILL", CGV, {}),
     ("mentions.html", "Mentions légales, NOMBRILL", MENTIONS, {}),
     ("confidentialite.html", "Données personnelles, NOMBRILL", CONFID, {}),

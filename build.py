@@ -1,6 +1,6 @@
 """Assemble les pages du site NOMBRILL à partir d'un en-tête et d'un pied de page communs.
 Sortie : dist/ (dossier à ouvrir dans VS Code ou à mettre en ligne)."""
-import os, shutil, sys
+import datetime, os, shutil, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(ROOT, "dist")
@@ -32,6 +32,11 @@ STATS = ("<script type=\"module\" src=\"https://static.cloudflareinsights.com/be
          "data-cf-beacon='{\"token\": \"d69687eb373b4363b6b3bf0a09395241\"}'></script>")
 
 
+LDJSON = ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization",'
+          '"name":"NOMBRILL","url":"https://nombrill.fr/","logo":"https://nombrill.fr/assets/favicon.svg",'
+          '"email":"contact@nombrill.fr"}</script>')
+
+
 def head(title, desc, fname="index.html"):
     url = "https://nombrill.fr/" + ("" if fname == "index.html" else fname)
     seo = ('<meta name="robots" content="noindex">' if fname in NOINDEX else
@@ -41,7 +46,7 @@ def head(title, desc, fname="index.html"):
            f'<meta property="og:title" content="{title}">\n<meta property="og:description" content="{desc}">\n'
            '<meta property="og:image" content="https://nombrill.fr/img/partage.jpg">\n'
            '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
-           '<meta name="twitter:card" content="summary_large_image">')
+           '<meta name="twitter:card" content="summary_large_image">' + (("\n" + LDJSON) if fname == "index.html" else ""))
     return f"""<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
@@ -133,7 +138,7 @@ def build(pages):
     with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for n in pub:
-            f.write(f"  <url><loc>{base}{'' if n == 'index.html' else n}</loc></url>\n")
+            f.write(f"  <url><loc>{base}{'' if n == 'index.html' else n}</loc><lastmod>{datetime.date.today().isoformat()}</lastmod></url>\n")
         f.write("</urlset>\n")
     with open(os.path.join(DIST, "robots.txt"), "w") as f:
         f.write("User-agent: *\nDisallow: /merci.html\nSitemap: " + base + "sitemap.xml\n")

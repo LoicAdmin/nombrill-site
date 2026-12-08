@@ -1976,3 +1976,12 @@ a.badge360:hover { background: var(--stone); }
     margin-bottom: 12px;
   }
 }
+.price > span {
+  white-space: nowrap;
+}
+@media (max-width: 640px) {
+  .opt-head {
+    flex-wrap: wrap;
+    gap: 4px 12px;
+  }
+}

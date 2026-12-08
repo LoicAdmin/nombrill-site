@@ -19,7 +19,7 @@ window.NBR_DEFAUT = {
   },
   site: {
     bandeau: { actif: true, texte: "Lancement prévu début 2027 : laissez votre e-mail en bas de page pour être prévenu de l'ouverture." },
-    livraison: [549, 759, 929, 959, 1119, 1739],
+    livraison: [590, 590, 590, 590, 590, 590],
   },
 };
 
