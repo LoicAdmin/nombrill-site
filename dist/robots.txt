@@ -1,4 +1,5 @@
 User-agent: *
 Disallow: /merci.html
 Disallow: /merci-avis.html
+Disallow: /merci-retour.html
 Sitemap: https://nombrill.fr/sitemap.xml

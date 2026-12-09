@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Retours, avis et rétractation, NOMBRILL</title>
+<title>Retours et rétractation, NOMBRILL</title>
 <meta name="description" content="NOMBRILL, la serpillière pour raclette qui se pose autour du manche, tenue au centre par son œillet et son collier.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css?v=20261209">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="NOMBRILL">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://nombrill.fr/retractation.html">
-<meta property="og:title" content="Retours, avis et rétractation, NOMBRILL">
+<meta property="og:title" content="Retours et rétractation, NOMBRILL">
 <meta property="og:description" content="NOMBRILL, la serpillière pour raclette qui se pose autour du manche, tenue au centre par son œillet et son collier.">
 <meta property="og:image" content="https://nombrill.fr/img/partage.jpg">
 <meta property="og:image:width" content="1200">
@@ -37,47 +37,34 @@
   <div class="wrap"><nav class="crumbs" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> / Retours</nav><h1 id="h-retour">Retours et droit de rétractation</h1></div>
 </section>
 <section><div class="wrap legal-doc">
-<p class="warn">Un retour, un avis ou une idée sur NOMBRILL ? <a href="#avis-form">Écrivez-nous avec le formulaire en bas de page</a>.</p>
 <p>Vous avez 14 jours à compter de la réception de votre commande pour changer d'avis, sans donner de raison. Les frais de retour restent à votre charge.</p>
 <h2>Comment faire</h2>
-<ol><li>Envoyez une déclaration claire à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>, ou le formulaire ci-dessous.</li><li>Renvoyez le produit à 13 rue de Senlis, 59176 Masny dans les 14 jours suivant votre déclaration.</li><li>Vous êtes remboursé dans les 14 jours, par le même moyen de paiement.</li></ol>
+<ol><li>Remplissez le formulaire de retour ci-dessous, ou envoyez une déclaration claire à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>. Vous recevez un accusé de réception par e-mail.</li><li>Renvoyez le produit à 13 rue de Senlis, 59176 Masny dans les 14 jours suivant votre déclaration.</li><li>Vous êtes remboursé dans les 14 jours, par le même moyen de paiement.</li></ol>
 <h2>Formulaire de rétractation</h2>
 <p class="form">À l'attention de Loïc Martinot, 13 rue de Senlis, 59176 Masny, <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a> : je vous notifie par la présente ma rétractation du contrat portant sur la vente du bien ci-dessous. Commandé le : … Reçu le : … Nom : … Adresse : … Signature (sauf envoi par e-mail) : … Date : …</p>
-<h2 id="avis">Un retour, un avis ?</h2>
-<p>Votre avis sur le produit, une idée, un problème, ou une demande de retour : écrivez-nous ici. Pour un retour de produit, indiquez votre nom, la date de commande et laissez votre e-mail.</p>
-
-<form class="avis" id="avis-form" name="avis" method="POST" action="/merci-avis.html" data-netlify="true" netlify-honeypot="site-web" data-avis>
-  <input type="hidden" name="form-name" value="avis">
+<h2 id="demande">Demander un retour</h2>
+<form class="avis" id="retour-form" name="retour" method="POST" action="/merci-retour.html" data-netlify="true" netlify-honeypot="site-web" data-avis>
+  <input type="hidden" name="form-name" value="retour">
   <p class="hp"><label>Ne pas remplir <input name="site-web" tabindex="-1" autocomplete="off"></label></p>
   <div class="row">
-    <fieldset><legend>C'est à propos de…</legend><div class="choices">
-      <label><input type="radio" name="sujet" value="Avis sur le produit" checked><span>Mon avis sur le produit</span></label>
-      <label><input type="radio" name="sujet" value="Idée ou suggestion"><span>Une idée, une suggestion</span></label>
-      <label><input type="radio" name="sujet" value="Problème sur le site"><span>Un problème sur le site</span></label>
-      <label><input type="radio" name="sujet" value="Retour d'un produit"><span>Retourner un produit</span></label>
-      <label><input type="radio" name="sujet" value="Autre"><span>Autre chose</span></label>
-    </div></fieldset>
-    <fieldset class="note"><legend>Votre note <span class="opt">(facultatif)</span></legend>
-      <div class="stars">
-        <input type="radio" id="note5" name="note" value="5"><label for="note5" title="5 sur 5"><span class="sr">5 sur 5</span></label>
-        <input type="radio" id="note4" name="note" value="4"><label for="note4" title="4 sur 5"><span class="sr">4 sur 5</span></label>
-        <input type="radio" id="note3" name="note" value="3"><label for="note3" title="3 sur 5"><span class="sr">3 sur 5</span></label>
-        <input type="radio" id="note2" name="note" value="2"><label for="note2" title="2 sur 5"><span class="sr">2 sur 5</span></label>
-        <input type="radio" id="note1" name="note" value="1"><label for="note1" title="1 sur 5"><span class="sr">1 sur 5</span></label>
-      </div>
-    </fieldset>
-    <p><label for="avis-msg">Votre message</label><textarea id="avis-msg" name="message" rows="6" required maxlength="3000" placeholder="Ce qui vous plaît, ce qui vous gêne, ce qui vous manque…"></textarea></p>
     <div class="duo">
-      <p><label for="avis-nom">Prénom <span class="opt">(facultatif)</span></label><input id="avis-nom" name="prenom" autocomplete="given-name" maxlength="60"></p>
-      <p><label for="avis-mail">E-mail <span class="opt">(facultatif, pour vous répondre)</span></label><input id="avis-mail" type="email" name="email" autocomplete="email" placeholder="vous@exemple.fr"></p>
+      <p><label for="r-nom">Nom et prénom</label><input id="r-nom" name="nom" required autocomplete="name" maxlength="100"></p>
+      <p><label for="r-mail">E-mail</label><input id="r-mail" type="email" name="email" required autocomplete="email" placeholder="vous@exemple.fr"></p>
     </div>
-    <p class="check"><label><input type="checkbox" name="publication" value="oui"> J'accepte que mon avis soit publié sur le site, avec mon prénom seulement.</label></p>
-    <p><button class="btn primary" type="submit">Envoyer</button></p>
-    <p class="fine">Vos réponses sont enregistrées par notre hébergeur Netlify et ne servent qu'à améliorer NOMBRILL et à vous répondre. <a href="confidentialite.html">En savoir plus</a></p>
+    <p><label for="r-adr">Adresse de livraison</label><input id="r-adr" name="adresse" required autocomplete="street-address" maxlength="200"></p>
+    <div class="duo">
+      <p><label for="r-cmd">Numéro ou date de commande</label><input id="r-cmd" name="commande" required maxlength="60"></p>
+      <p><label for="r-recu">Reçu le <span class="opt">(facultatif)</span></label><input id="r-recu" type="date" name="recu_le"></p>
+    </div>
+    <p><label for="r-art">Article(s) à retourner</label><input id="r-art" name="articles" required maxlength="200" placeholder="Ex. : 1 NOMBRILL Classic, collier 24 mm"></p>
+    <p><label for="r-msg">Motif <span class="opt">(facultatif, vous n'avez pas à vous justifier)</span></label><textarea id="r-msg" name="motif" rows="4" maxlength="2000"></textarea></p>
+    <p class="check"><label><input type="checkbox" name="declaration" value="oui" required> Je vous notifie ma rétractation du contrat de vente des articles ci-dessus.</label></p>
+    <p><button class="btn primary" type="submit">Envoyer ma demande de retour</button></p>
+    <p class="fine">Votre demande est enregistrée par notre hébergeur Netlify et sert uniquement à traiter votre retour. <a href="confidentialite.html">En savoir plus</a></p>
   </div>
-  <p class="ok" role="status" hidden>Merci, votre message est bien arrivé !</p>
+  <p class="ok" role="status" hidden>Demande reçue. Vous allez recevoir un accusé de réception par e-mail avec la marche à suivre pour renvoyer le colis.</p>
 </form>
-
+<p>Un avis ou une idée plutôt qu'un retour ? <a href="avis.html">Donnez votre avis</a>.</p>
 </div></section>
 
 </main>
@@ -103,7 +90,7 @@
         <p class="tag">La serpillière pour raclette tenue par le centre. Lancement prévu début 2027. Les prix affichés sont ceux prévus pour le lancement.</p>
       </div>
       <div><h2>Produit</h2><ul><li><a href="produit.html">NOMBRILL Classic</a></li><li><a href="gamme.html">La gamme</a></li><li><a href="pose.html">La pose</a></li></ul></div>
-      <div><h2>Aide</h2><ul><li><a href="compatibilite.html">Compatibilité</a></li><li><a href="aide.html">Questions fréquentes</a></li><li><a href="conseils.html">Conseils</a></li><li><a href="retractation.html">Retours et avis</a></li><li><a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a></li></ul></div>
+      <div><h2>Aide</h2><ul><li><a href="compatibilite.html">Compatibilité</a></li><li><a href="aide.html">Questions fréquentes</a></li><li><a href="conseils.html">Conseils</a></li><li><a href="retractation.html">Retours</a></li><li><a href="avis.html">Donner votre avis</a></li><li><a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a></li></ul></div>
       <div><h2>Informations</h2><ul><li><a href="cgv.html">Conditions de vente</a></li><li><a href="mentions.html">Mentions légales</a></li><li><a href="confidentialite.html">Données personnelles</a></li></ul></div>
     </div>
     <div class="legal"><span>© 2026 NOMBRILL</span><span>Images : rendus 3D et visuels de présentation du prototype, créés par ordinateur</span><span>Modèle déposé, INPI n° 20264220</span></div>

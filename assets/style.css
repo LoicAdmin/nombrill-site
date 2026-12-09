@@ -1993,7 +1993,7 @@ a.badge360:hover { background: var(--stone); }
 .avis legend, .avis label[for] { font-weight: 600; color: var(--ink); margin-bottom: 8px; display: block; }
 .avis .opt { font-weight: 400; color: var(--muted); }
 .avis p { margin: 0; }
-.avis textarea, .avis input[type="email"], .avis input:not([type]) {
+.avis textarea, .avis input[type="email"], .avis input[type="date"], .avis input:not([type]) {
   width: 100%; font: 400 16px/1.5 var(--body); color: var(--ink);
   background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px;
 }
