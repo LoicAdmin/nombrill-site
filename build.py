@@ -1,6 +1,6 @@
 """Assemble les pages du site NOMBRILL à partir d'un en-tête et d'un pied de page communs.
 Sortie : dist/ (dossier à ouvrir dans VS Code ou à mettre en ligne)."""
-import datetime, os, shutil, sys
+import datetime, json, os, shutil, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(ROOT, "dist")
@@ -32,9 +32,74 @@ STATS = ("<script type=\"module\" src=\"https://static.cloudflareinsights.com/be
          "data-cf-beacon='{\"token\": \"d69687eb373b4363b6b3bf0a09395241\"}'></script>")
 
 
-LDJSON = ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization",'
-          '"name":"NOMBRILL","url":"https://nombrill.fr/","logo":"https://nombrill.fr/assets/favicon.svg",'
-          '"email":"contact@nombrill.fr"}</script>')
+# Fiche produit pour Google (données structurées de produit.html et flux Merchant Center).
+# Le jour de l'ouverture de la vente : VENTE_OUVERTE = True, puis python3 build.py.
+# Le prix et les frais de port doivent rester égaux à ceux du Google Sheet et du panier.
+VENTE_OUVERTE = False
+PRODUIT_GOOGLE = {
+    "id": "NBR-CL-6050",
+    "titre": "Serpillière pour raclette NOMBRILL Classic, coton gaufré 60 × 50 cm",
+    "description": ("Serpillière pour raclette en coton gaufré nid d'abeille, 60 × 50 cm. Elle se pose autour du manche "
+                    "sans dévisser la raclette : un œillet central ouvrable par 3 pressions et un collier en silicone "
+                    "la tiennent au centre. Collier au choix de 20 à 28 mm selon le diamètre du manche. Pour raclettes "
+                    "de 35 à 45 cm à manche central. Lavable en machine à 60 °C. Vendue seule, sans manche ni raclette."),
+    "prix": "12.90",
+    "port": "5.90",
+    "images": ["img/photo.webp", "img/photo2.webp", "img/flat.webp", "img/detail.webp"],
+    "categorie": "Maison et jardin > Fournitures ménagères > Produits d'entretien ménager > Serpillières",
+}
+BASE = "https://nombrill.fr/"
+
+LDJSON = ('<script type="application/ld+json">' + json.dumps({
+    "@context": "https://schema.org", "@type": "OnlineStore", "name": "NOMBRILL", "url": BASE,
+    "logo": BASE + "assets/favicon.svg", "email": "contact@nombrill.fr",
+    "address": {"@type": "PostalAddress", "streetAddress": "13 rue de Senlis", "postalCode": "59176",
+                "addressLocality": "Masny", "addressCountry": "FR"},
+    "hasShippingService": {
+        "@type": "ShippingService", "name": "Colissimo à domicile",
+        "description": "Colissimo à domicile en France métropolitaine, même prix quel que soit le nombre de serpillières.",
+        "fulfillmentType": "https://schema.org/FulfillmentTypeDelivery",
+        "handlingTime": {"@type": "ServicePeriod", "duration": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "DAY"}},
+        "shippingConditions": [{
+            "@type": "ShippingConditions",
+            "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "FR"},
+            "shippingRate": {"@type": "MonetaryAmount", "value": float(PRODUIT_GOOGLE["port"]), "currency": "EUR"},
+            "transitTime": {"@type": "ServicePeriod", "duration": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 3, "unitCode": "DAY"}}}]},
+    "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy", "applicableCountry": "FR", "returnPolicyCountry": "FR",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 14,
+        "returnMethod": "https://schema.org/ReturnByMail", "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility",
+        "refundType": "https://schema.org/FullRefund", "merchantReturnLink": BASE + "retractation.html"},
+}, ensure_ascii=False) + '</script>')
+
+
+def produit_ldjson():
+    g = PRODUIT_GOOGLE
+    return ('<script type="application/ld+json">' + json.dumps({
+        "@context": "https://schema.org", "@type": "Product", "name": g["titre"], "description": g["description"],
+        "sku": g["id"], "mpn": g["id"], "brand": {"@type": "Brand", "name": "NOMBRILL"},
+        "image": [BASE + i for i in g["images"]], "material": "Coton", "url": BASE + "produit.html",
+        "offers": {"@type": "Offer", "url": BASE + "produit.html", "price": g["prix"], "priceCurrency": "EUR",
+                   "itemCondition": "https://schema.org/NewCondition",
+                   "availability": "https://schema.org/" + ("InStock" if VENTE_OUVERTE else "OutOfStock"),
+                   "seller": {"@type": "Organization", "name": "NOMBRILL"}},
+    }, ensure_ascii=False) + '</script>')
+
+
+def flux_google():
+    """Flux produit pour Google Merchant Center (texte séparé par des tabulations), publié sur nombrill.fr/flux-google.tsv."""
+    g = PRODUIT_GOOGLE
+    champs = [
+        ("id", g["id"]), ("title", g["titre"]), ("description", g["description"]),
+        ("link", BASE + "produit.html"), ("image_link", BASE + g["images"][0]),
+        ("additional_image_link", ",".join(BASE + i for i in g["images"][1:])),
+        ("availability", "in_stock" if VENTE_OUVERTE else "out_of_stock"),
+        ("price", g["prix"] + " EUR"), ("condition", "new"), ("brand", "NOMBRILL"),
+        ("mpn", g["id"]), ("identifier_exists", "no"),
+        ("google_product_category", g["categorie"]), ("product_type", "Serpillières pour raclette"),
+        ("material", "Coton"), ("shipping", "FR:::" + g["port"] + " EUR"),
+    ]
+    return "\t".join(k for k, _ in champs) + "\n" + "\t".join(v for _, v in champs) + "\n"
 
 
 def head(title, desc, fname="index.html"):
@@ -47,7 +112,8 @@ def head(title, desc, fname="index.html"):
            f'<meta property="og:title" content="{title}">\n<meta property="og:description" content="{desc}">\n'
            '<meta property="og:image" content="https://nombrill.fr/img/partage.jpg">\n'
            '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
-           '<meta name="twitter:card" content="summary_large_image">' + (("\n" + LDJSON) if fname == "index.html" else ""))
+           '<meta name="twitter:card" content="summary_large_image">' + (("\n" + LDJSON) if fname == "index.html" else "")
+           + (("\n" + produit_ldjson()) if fname == "produit.html" else ""))
     return f"""<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
@@ -134,7 +200,7 @@ def build(pages):
     for fname, title, body, extra in pages:
         with open(os.path.join(DIST, fname), "w", encoding="utf-8") as f:
             f.write(page(fname, title, body, **extra))
-    base = "https://nombrill.fr/"
+    base = BASE
     pub = [p[0] for p in pages if p[0] not in NOINDEX]
     with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
@@ -143,6 +209,8 @@ def build(pages):
         f.write("</urlset>\n")
     with open(os.path.join(DIST, "robots.txt"), "w") as f:
         f.write("User-agent: *\nDisallow: /merci.html\nDisallow: /merci-avis.html\nDisallow: /merci-retour.html\nSitemap: " + base + "sitemap.xml\n")
+    with open(os.path.join(DIST, "flux-google.tsv"), "w", encoding="utf-8") as f:
+        f.write(flux_google())
     shutil.copy(os.path.join(ROOT, "static_netlify.toml"), os.path.join(DIST, "netlify.toml"))
     # la page d'administration ne sert que dans l'aperçu claude.ai : elle n'est pas publiée sur Netlify
     for f in ("admin.html", os.path.join("assets", "admin.js")):
