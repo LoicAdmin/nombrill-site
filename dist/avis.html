@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donner votre avis, NOMBRILL</title>
+<meta name="description" content="Un avis, une idée ou une question sur la serpillière pour raclette NOMBRILL : écrivez-nous, chaque message est lu.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=20261209">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="canonical" href="https://nombrill.fr/avis.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NOMBRILL">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://nombrill.fr/avis.html">
+<meta property="og:title" content="Donner votre avis, NOMBRILL">
+<meta property="og:description" content="Un avis, une idée ou une question sur la serpillière pour raclette NOMBRILL : écrivez-nous, chaque message est lu.">
+<meta property="og:image" content="https://nombrill.fr/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<div class="annonce" id="annonce" hidden><span></span></div>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="NOMBRILL, accueil"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#F2C230"/><circle cx="14" cy="14" r="5.2" fill="#16201B"/><circle cx="14" cy="14" r="2.2" fill="#F5F2EA"/></svg>NOMBRILL</a>
+    <nav class="nav" aria-label="Navigation principale"><a href="produit.html">Le produit</a><a href="pose.html">La pose</a><a href="compatibilite.html">Compatibilité</a><a href="gamme.html">La gamme</a><a href="aide.html">Aide</a></nav>
+    <button type="button" class="cart-btn" data-cart-open aria-label="Ouvrir le panier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2.2l2.2 11h10.8l2-8H6.3"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><span class="label">Panier</span><span class="count" data-cart-count>0</span></button>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Menu"><a href="produit.html">Le produit</a><a href="pose.html">La pose</a><a href="compatibilite.html">Compatibilité</a><a href="gamme.html">La gamme</a><a href="aide.html">Aide</a><a class="btn primary" href="#lancement">Être prévenu du lancement</a></nav>
+<main id="contenu">
+
+<section class="page-head" aria-labelledby="h-avis">
+  <div class="wrap"><nav class="crumbs" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> / Votre avis</nav><h1 id="h-avis">Votre avis nous aide</h1></div>
+</section>
+<section><div class="wrap legal-doc">
+<p>Une remarque sur le site, une idée, une question, ou votre avis après avoir essayé NOMBRILL : écrivez-nous ici. Chaque message est lu par Loïc, qui fabrique NOMBRILL. Si vous laissez votre e-mail, il vous répond.</p>
+<form class="avis" name="avis" method="POST" action="/merci-avis.html" data-netlify="true" netlify-honeypot="site-web" data-avis>
+  <input type="hidden" name="form-name" value="avis">
+  <p class="hp"><label>Ne pas remplir <input name="site-web" tabindex="-1" autocomplete="off"></label></p>
+  <div class="row">
+    <fieldset><legend>C'est à propos de…</legend><div class="choices">
+      <label><input type="radio" name="sujet" value="Avis sur le produit" checked><span>Mon avis sur le produit</span></label>
+      <label><input type="radio" name="sujet" value="Idée ou suggestion"><span>Une idée, une suggestion</span></label>
+      <label><input type="radio" name="sujet" value="Problème sur le site"><span>Un problème sur le site</span></label>
+      <label><input type="radio" name="sujet" value="Autre"><span>Autre chose</span></label>
+    </div></fieldset>
+    <fieldset class="note"><legend>Votre note <span class="opt">(facultatif)</span></legend>
+      <div class="stars">
+        <input type="radio" id="note5" name="note" value="5"><label for="note5" title="5 sur 5"><span class="sr">5 sur 5</span></label>
+        <input type="radio" id="note4" name="note" value="4"><label for="note4" title="4 sur 5"><span class="sr">4 sur 5</span></label>
+        <input type="radio" id="note3" name="note" value="3"><label for="note3" title="3 sur 5"><span class="sr">3 sur 5</span></label>
+        <input type="radio" id="note2" name="note" value="2"><label for="note2" title="2 sur 5"><span class="sr">2 sur 5</span></label>
+        <input type="radio" id="note1" name="note" value="1"><label for="note1" title="1 sur 5"><span class="sr">1 sur 5</span></label>
+      </div>
+    </fieldset>
+    <p><label for="avis-msg">Votre message</label><textarea id="avis-msg" name="message" rows="6" required maxlength="3000" placeholder="Ce qui vous plaît, ce qui vous gêne, ce qui vous manque…"></textarea></p>
+    <div class="duo">
+      <p><label for="avis-nom">Prénom <span class="opt">(facultatif)</span></label><input id="avis-nom" name="prenom" autocomplete="given-name" maxlength="60"></p>
+      <p><label for="avis-mail">E-mail <span class="opt">(facultatif, pour vous répondre)</span></label><input id="avis-mail" type="email" name="email" autocomplete="email" placeholder="vous@exemple.fr"></p>
+    </div>
+    <p class="check"><label><input type="checkbox" name="publication" value="oui"> J'accepte que mon avis soit publié sur le site, avec mon prénom seulement.</label></p>
+    <p><button class="btn primary" type="submit">Envoyer</button></p>
+    <p class="fine">Vos réponses sont enregistrées par notre hébergeur Netlify et ne servent qu'à améliorer NOMBRILL et à vous répondre. <a href="confidentialite.html">En savoir plus</a></p>
+  </div>
+  <p class="ok" role="status" hidden>Merci, votre message est bien arrivé !</p>
+</form>
+</div></section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <section class="launch" id="lancement" aria-labelledby="lancement-t">
+      <div>
+        <h2 id="lancement-t">Prévenez-moi du lancement</h2>
+        <p>Lancement prévu début 2027. Laissez votre e-mail : vous recevrez un seul message, le jour de l'ouverture.</p>
+      </div>
+      <form name="lancement" method="POST" action="/" data-netlify="true" netlify-honeypot="site-web" data-launch>
+        <input type="hidden" name="form-name" value="lancement">
+        <p class="hp"><label>Ne pas remplir <input name="site-web" tabindex="-1" autocomplete="off"></label></p>
+        <label class="sr" for="lancement-mail">Votre e-mail</label>
+        <div class="row"><input id="lancement-mail" type="email" name="email" required placeholder="vous@exemple.fr" autocomplete="email"><button class="btn primary" type="submit">Me prévenir</button></div>
+        <p class="fine">Votre adresse sert uniquement à vous annoncer l'ouverture, puis elle est supprimée. <a href="confidentialite.html">En savoir plus</a></p>
+        <p class="ok" role="status" hidden>C'est noté, merci ! Vous serez prévenu le jour de l'ouverture.</p>
+      </form>
+    </section>
+    <div class="grid">
+      <div>
+        <a class="logo" href="index.html"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#F2C230"/><circle cx="14" cy="14" r="5.2" fill="#16201B"/><circle cx="14" cy="14" r="2.2" fill="#F5F2EA"/></svg>NOMBRILL</a>
+        <p class="tag">La serpillière pour raclette tenue par le centre. Lancement prévu début 2027. Les prix affichés sont ceux prévus pour le lancement.</p>
+      </div>
+      <div><h2>Produit</h2><ul><li><a href="produit.html">NOMBRILL Classic</a></li><li><a href="gamme.html">La gamme</a></li><li><a href="pose.html">La pose</a></li></ul></div>
+      <div><h2>Aide</h2><ul><li><a href="compatibilite.html">Compatibilité</a></li><li><a href="aide.html">Questions fréquentes</a></li><li><a href="conseils.html">Conseils</a></li><li><a href="retractation.html">Retours</a></li><li><a href="avis.html">Donner votre avis</a></li><li><a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a></li></ul></div>
+      <div><h2>Informations</h2><ul><li><a href="cgv.html">Conditions de vente</a></li><li><a href="mentions.html">Mentions légales</a></li><li><a href="confidentialite.html">Données personnelles</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 NOMBRILL</span><span>Images : rendus 3D et visuels de présentation du prototype, créés par ordinateur</span><span>Modèle déposé, INPI n° 20264220</span></div>
+  </div>
+</footer>
+<script src="assets/boutique.js"></script>
+<script src="assets/contenu.js"></script>
+<script src="assets/anim.js"></script>
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d69687eb373b4363b6b3bf0a09395241"}'></script>
+</body>
+</html>

@@ -384,7 +384,7 @@ AIDE = f"""
 <section style="padding-bottom:112px">
   <div class="wrap faq-grid">
     <div class="acc">{faq_html}</div>
-    <aside class="contact-card"><h2>Une autre question ?</h2><p>Écrivez-nous, réponse sous 48 h ouvrées.</p><p><b><a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a></b></p></aside>
+    <aside class="contact-card"><h2>Une autre question ?</h2><p>Écrivez-nous, réponse sous 48 h ouvrées.</p><p><b><a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a></b></p><p>Un avis, une idée ? <a href="avis.html">Donnez votre avis</a></p></aside>
   </div>
 </section>
 """
@@ -429,6 +429,7 @@ CONFID = legal("donnees", "Données personnelles", "Données personnelles", """
 <h2>Cookies et stockage dans le navigateur</h2><p>Le site ne dépose aucun cookie de mesure d'audience, de publicité ou de réseau social. Le contenu du panier et une copie temporaire des textes du site sont gardés dans votre navigateur (stockage local et stockage de session), uniquement pour faire fonctionner le site. Ces éléments ne demandent pas de consentement, et vous pouvez les effacer à tout moment dans les réglages de votre navigateur. Les polices et les scripts du site sont hébergés sur le site, à l'exception de l'outil de mesure d'audience décrit ci-dessous.</p>
 <h2>Mesure d'audience</h2><p>Le site compte ses visites avec Cloudflare Web Analytics (Cloudflare, Inc., États-Unis), sans cookie et sans rien enregistrer dans votre navigateur. Le service donne des chiffres globaux (pages vues, visites, pages d'arrivée, type d'appareil) et ne suit pas les visiteurs individuellement. Pour cela, votre navigateur charge un petit script depuis les serveurs de Cloudflare, qui reçoivent, comme tout serveur web, votre adresse IP et l'adresse de la page consultée. Base légale : notre intérêt légitime à connaître la fréquentation du site.</p>
 <h2>Inscription au lancement</h2><p>Si vous laissez votre e-mail dans le formulaire « Prévenez-moi du lancement », il sert uniquement à vous envoyer un message le jour de l'ouverture de la boutique. Il est enregistré par notre hébergeur Netlify (États-Unis, encadré par les clauses contractuelles types de la Commission européenne), n'est jamais vendu ni transmis, et il est supprimé au plus tard 3 mois après l'ouverture. Base légale : votre consentement, que vous pouvez retirer à tout moment par simple e-mail.</p>
+<h2>Formulaire d'avis</h2><p>Si vous écrivez via la page « Votre avis », votre message, votre note et, si vous les donnez, votre prénom et votre e-mail sont enregistrés par notre hébergeur Netlify (États-Unis, encadré par les clauses contractuelles types de la Commission européenne). Ils servent à vous répondre et à améliorer le produit, et sont supprimés au plus tard 2 ans après votre message. Votre avis n'est publié sur le site que si vous avez coché la case prévue, avec votre prénom seulement. Base légale : votre consentement, que vous pouvez retirer à tout moment par simple e-mail.</p>
 <h2>Commandes</h2><p>À l'ouverture de la vente, les données de commande (nom, adresse, e-mail) serviront à traiter le paiement et la livraison, et seront conservées pendant la durée légale.</p>
 <p>Vous pouvez accéder à vos données, les faire rectifier ou supprimer en écrivant à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>. Vous pouvez aussi saisir la CNIL.</p>
 """)
@@ -439,6 +440,45 @@ RETRACT = legal("retour", "Retours", "Retours et droit de rétractation", """
 <ol><li>Envoyez une déclaration claire à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>, ou le formulaire ci-dessous.</li><li>Renvoyez le produit à 13 rue de Senlis, 59176 Masny dans les 14 jours suivant votre déclaration.</li><li>Vous êtes remboursé dans les 14 jours, par le même moyen de paiement.</li></ol>
 <h2>Formulaire de rétractation</h2>
 <p class="form">À l'attention de Loïc Martinot, 13 rue de Senlis, 59176 Masny, <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a> : je vous notifie par la présente ma rétractation du contrat portant sur la vente du bien ci-dessous. Commandé le : … Reçu le : … Nom : … Adresse : … Signature (sauf envoi par e-mail) : … Date : …</p>
+""")
+
+AVIS = legal("avis", "Votre avis", "Votre avis nous aide", """
+<p>Une remarque sur le site, une idée, une question, ou votre avis après avoir essayé NOMBRILL : écrivez-nous ici. Chaque message est lu par Loïc, qui fabrique NOMBRILL. Si vous laissez votre e-mail, il vous répond.</p>
+<form class="avis" name="avis" method="POST" action="/merci-avis.html" data-netlify="true" netlify-honeypot="site-web" data-avis>
+  <input type="hidden" name="form-name" value="avis">
+  <p class="hp"><label>Ne pas remplir <input name="site-web" tabindex="-1" autocomplete="off"></label></p>
+  <div class="row">
+    <fieldset><legend>C'est à propos de…</legend><div class="choices">
+      <label><input type="radio" name="sujet" value="Avis sur le produit" checked><span>Mon avis sur le produit</span></label>
+      <label><input type="radio" name="sujet" value="Idée ou suggestion"><span>Une idée, une suggestion</span></label>
+      <label><input type="radio" name="sujet" value="Problème sur le site"><span>Un problème sur le site</span></label>
+      <label><input type="radio" name="sujet" value="Autre"><span>Autre chose</span></label>
+    </div></fieldset>
+    <fieldset class="note"><legend>Votre note <span class="opt">(facultatif)</span></legend>
+      <div class="stars">
+        <input type="radio" id="note5" name="note" value="5"><label for="note5" title="5 sur 5"><span class="sr">5 sur 5</span></label>
+        <input type="radio" id="note4" name="note" value="4"><label for="note4" title="4 sur 5"><span class="sr">4 sur 5</span></label>
+        <input type="radio" id="note3" name="note" value="3"><label for="note3" title="3 sur 5"><span class="sr">3 sur 5</span></label>
+        <input type="radio" id="note2" name="note" value="2"><label for="note2" title="2 sur 5"><span class="sr">2 sur 5</span></label>
+        <input type="radio" id="note1" name="note" value="1"><label for="note1" title="1 sur 5"><span class="sr">1 sur 5</span></label>
+      </div>
+    </fieldset>
+    <p><label for="avis-msg">Votre message</label><textarea id="avis-msg" name="message" rows="6" required maxlength="3000" placeholder="Ce qui vous plaît, ce qui vous gêne, ce qui vous manque…"></textarea></p>
+    <div class="duo">
+      <p><label for="avis-nom">Prénom <span class="opt">(facultatif)</span></label><input id="avis-nom" name="prenom" autocomplete="given-name" maxlength="60"></p>
+      <p><label for="avis-mail">E-mail <span class="opt">(facultatif, pour vous répondre)</span></label><input id="avis-mail" type="email" name="email" autocomplete="email" placeholder="vous@exemple.fr"></p>
+    </div>
+    <p class="check"><label><input type="checkbox" name="publication" value="oui"> J'accepte que mon avis soit publié sur le site, avec mon prénom seulement.</label></p>
+    <p><button class="btn primary" type="submit">Envoyer</button></p>
+    <p class="fine">Vos réponses sont enregistrées par notre hébergeur Netlify et ne servent qu'à améliorer NOMBRILL et à vous répondre. <a href="confidentialite.html">En savoir plus</a></p>
+  </div>
+  <p class="ok" role="status" hidden>Merci, votre message est bien arrivé !</p>
+</form>
+""")
+
+MERCI_AVIS = legal("merci-avis", "Votre avis", "Merci pour votre message", """
+<p>Il est bien arrivé et sera lu avec attention. Si vous avez laissé votre e-mail, vous aurez une réponse sous 48 h ouvrées.</p>
+<p><a href="index.html">Retour à l'accueil</a></p>
 """)
 
 MERCI = """
@@ -468,6 +508,9 @@ PAGES = [
     ("confidentialite.html", "Données personnelles, NOMBRILL", CONFID, {}),
     ("retractation.html", "Retours et rétractation, NOMBRILL", RETRACT, {}),
     ("admin.html", "Administration, NOMBRILL", ADMIN, {"scripts": '<script src="assets/admin.js"></script>'}),
+    ("avis.html", "Donner votre avis, NOMBRILL", AVIS,
+     {"desc": "Un avis, une idée ou une question sur la serpillière pour raclette NOMBRILL : écrivez-nous, chaque message est lu."}),
+    ("merci-avis.html", "Merci pour votre message, NOMBRILL", MERCI_AVIS, {}),
     ("404.html", "Page introuvable, NOMBRILL", NOTFOUND, {}),
     ("merci.html", "Merci pour votre commande, NOMBRILL", MERCI, {"body_attr": " data-clear-cart"}),
 ]

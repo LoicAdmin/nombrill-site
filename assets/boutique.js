@@ -222,11 +222,11 @@ window.SHOP = {
   render();
 
   /* Inscription au lancement (Netlify Forms), envoyée sans quitter la page */
-  document.querySelectorAll("form[data-launch]").forEach(function (f) {
+  document.querySelectorAll("form[data-launch], form[data-avis]").forEach(function (f) {
     f.addEventListener("submit", function (e) {
       if (!window.fetch) return;
       e.preventDefault();
-      var btn = f.querySelector("button");
+      var btn = f.querySelector("button[type=submit]");
       btn.disabled = true;
       fetch("/", {
         method: "POST",
