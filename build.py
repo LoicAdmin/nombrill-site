@@ -25,7 +25,7 @@ DESC_DEFAULT = ("NOMBRILL, la serpillière pour raclette qui se pose autour du m
                 "tenue au centre par son œillet et son collier.")
 
 
-NOINDEX = ("admin.html", "merci.html", "merci-avis.html", "merci-retour.html", "404.html")
+NOINDEX = ("qr.html", "admin.html", "merci.html", "merci-avis.html", "merci-retour.html", "404.html")
 
 # Mesure d'audience sans cookie ni stockage dans le navigateur (Cloudflare Web Analytics, compte de Loïc, site nombrill.fr)
 STATS = ("<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
@@ -104,7 +104,8 @@ def flux_google():
 
 def head(title, desc, fname="index.html"):
     url = "https://nombrill.fr/" + ("" if fname == "index.html" else fname)
-    seo = ('<meta name="robots" content="noindex">' if fname in NOINDEX else
+    seo = (('<meta name="robots" content="noindex">' + ('\n<link rel="canonical" href="https://nombrill.fr/">' if fname == "qr.html" else ""))
+           if fname in NOINDEX else
            f'<link rel="canonical" href="{url}">\n'
            f'<meta property="og:type" content="website">\n<meta property="og:site_name" content="NOMBRILL">\n'
            f'<meta property="og:locale" content="fr_FR">\n<meta property="og:url" content="{url}">\n'
