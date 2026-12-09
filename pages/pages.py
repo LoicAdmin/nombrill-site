@@ -18,7 +18,7 @@ INDEX = f"""
       <h1 id="h-hero" data-words>Elle se pose autour du manche, sans rien dévisser.</h1>
       <p class="lead">La toile a un trou au milieu. On la passe autour du manche, on ferme les trois pressions, et un collier la tient en bas.</p>
       <ul class="facts" aria-label="En bref">
-        <li><b data-price="classic">12,90 €</b> prix de lancement visé</li>
+        <li><b data-price="classic">14,90 €</b> prix de lancement visé</li>
         <li>Manches de <b>20 à 28 mm</b></li>
       </ul>
       <div class="ctas">
@@ -202,7 +202,7 @@ PRODUIT = f"""
       <div class="buybox">
         <span class="eyebrow">Serpillière pour raclette, 60 × 50 cm</span>
         <h1 id="h-prod">NOMBRILL Classic</h1>
-        <div class="price"><span data-price="classic">12,90 €</span> <small>prix de lancement visé, TVA non applicable (article 293 B du CGI)</small></div>
+        <div class="price"><span data-price="classic">14,90 €</span> <small>prix de lancement visé, TVA non applicable (article 293 B du CGI)</small></div>
         <p class="stock" data-stock="classic" hidden></p>
         <p style="color:var(--muted)">Coton gaufré, pour le ménage de tous les jours. Vendue seule, sans manche ni raclette.</p>
         <div class="opt">
@@ -320,7 +320,7 @@ COMPAT = f"""
 """
 
 MODELS = [
-    ("classic", "flat", "Classic", "Disponible au lancement", "Foyers", "12,90 €", "Coton gaufré, 60 × 50 cm, pour le ménage de tous les jours.", True),
+    ("classic", "flat", "Classic", "Disponible au lancement", "Foyers", "14,90 €", "Coton gaufré, 60 × 50 cm, pour le ménage de tous les jours.", True),
     ("pack", "photo2", "Pack de démarrage", "Au lancement", "Pour bien démarrer", "29,90 €", "Le collier à la taille de votre manche et 3 toiles Classic, pour en avoir toujours une propre. Ensuite, des recharges de 2 toiles.", False),
     ("micro", "g_micro", "Duo Micro", "Plus tard", "Sols fragiles", "14,90 €", "Microfibre double face, 60 × 50 cm. On la retourne sur le manche sans l'enlever, pour le parquet vitrifié et le béton ciré.", False),
     ("pro", "g_pro", "Pro", "Plus tard", "Pour les pros", "34,90 € les 4", "70 × 60 cm, 450 g/m², collier renforcé et bordure au code couleur d'hygiène, pour les raclettes jusqu'à 55 cm.", False),

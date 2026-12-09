@@ -11,7 +11,7 @@ window.NBR_SHEET = {
 
 window.NBR_DEFAUT = {
   produits: {
-    classic: { nom: "Classic", who: "Foyers", statut: "disponible", prix: 1290, unite: "", stock: null, description: "Coton gaufré, 60 × 50 cm, pour le ménage de tous les jours.", ordre: 1 },
+    classic: { nom: "Classic", who: "Foyers", statut: "disponible", prix: 1490, unite: "", stock: null, description: "Coton gaufré, 60 × 50 cm, pour le ménage de tous les jours.", ordre: 1 },
     micro: { nom: "Duo Micro", who: "Sols fragiles", statut: "bientot", prix: 1490, unite: "", stock: null, description: "Microfibre double face, 60 × 50 cm. On la retourne sur le manche sans l'enlever, pour le parquet vitrifié et le béton ciré.", ordre: 2 },
     pro: { nom: "Pro", who: "Agents d'entretien", statut: "bientot", prix: 3490, unite: "les 4", stock: null, description: "70 × 60 cm, 450 g/m², collier renforcé et bordure au code couleur d'hygiène, pour les raclettes jusqu'à 55 cm.", ordre: 3 },
     dose: { nom: "Dose", who: "Lavage malin", statut: "bientot", prix: 1290, unite: "", stock: null, description: "Une poche autour de l'œillet accueille une pastille de savon noir, qui se dilue pendant le lavage.", ordre: 4 },
