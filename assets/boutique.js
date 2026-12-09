@@ -24,7 +24,7 @@ window.SHOP = {
   },
   maxItems: 25,
   products: {
-    classic: { name: "NOMBRILL Classic", price: 1290, img: "img/flat.webp" },
+    classic: { name: "NOMBRILL Classic", price: 1490, img: "img/flat.webp" },
   },
 };
 

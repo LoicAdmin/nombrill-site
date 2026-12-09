@@ -44,7 +44,7 @@ PRODUIT_GOOGLE = {
                     "sans dévisser la raclette : un œillet central ouvrable par 3 pressions et un collier en silicone "
                     "la tiennent au centre. Collier au choix de 20 à 28 mm selon le diamètre du manche. Pour raclettes "
                     "de 35 à 45 cm à manche central. Lavable en machine à 60 °C. Vendue seule, sans manche ni raclette."),
-    "prix": "12.90",
+    "prix": "14.90",
     "port": "5.90",
     "images": ["img/photo.webp", "img/photo2.webp", "img/flat.webp", "img/detail.webp"],
     "categorie": "Maison et jardin > Fournitures ménagères > Produits d'entretien ménager > Serpillières",
