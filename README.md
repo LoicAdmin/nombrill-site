@@ -29,3 +29,10 @@ date: AAAA-MM-JJ
 ```
 
 suivi du texte en HTML simple (`<p>`, `<h2>`, `<ul>`, liens vers les pages du site). `python3 build.py` crée la page `conseils-mot-cle.html`, l'ajoute à la page Conseils et au plan du site.
+
+## Google Shopping (fiches gratuites Merchant Center)
+
+- `build.py` contient la fiche produit pour Google (`PRODUIT_GOOGLE`) et l'interrupteur `VENTE_OUVERTE`.
+- `python3 build.py` écrit les données structurées de `produit.html` (produit, prix, disponibilité), celles de l'accueil (boutique, livraison, retours) et le flux `flux-google.tsv`, publié sur https://nombrill.fr/flux-google.tsv.
+- Tant que `VENTE_OUVERTE = False`, Google lit « en rupture de stock » : le produit n'est pas affiché. Le jour de l'ouverture, passer à `True`, relancer `python3 build.py` et pousser sur `main`.
+- Le prix et les frais de port de `PRODUIT_GOOGLE` doivent rester égaux à ceux du Google Sheet : Google refuse la fiche si le prix affiché diffère.

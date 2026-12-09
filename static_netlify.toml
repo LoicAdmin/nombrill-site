@@ -23,3 +23,10 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
+
+# Flux produit lu par Google Merchant Center
+[[headers]]
+  for = "/flux-google.tsv"
+  [headers.values]
+    Content-Type = "text/tab-separated-values; charset=utf-8"
+    Cache-Control = "public, max-age=3600"
