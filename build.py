@@ -25,7 +25,7 @@ DESC_DEFAULT = ("NOMBRILL, la serpillière pour raclette qui se pose autour du m
                 "tenue au centre par son œillet et son collier.")
 
 
-NOINDEX = ("admin.html", "merci.html", "404.html")
+NOINDEX = ("admin.html", "merci.html", "merci-avis.html", "merci-retour.html", "404.html")
 
 # Mesure d'audience sans cookie ni stockage dans le navigateur (Cloudflare Web Analytics, compte de Loïc, site nombrill.fr)
 STATS = ("<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
@@ -52,7 +52,7 @@ def head(title, desc, fname="index.html"):
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css?v=20261208">
+<link rel="stylesheet" href="assets/style.css?v=20261209">
 <script>document.documentElement.classList.add("js")</script>
 {seo}"""
 
@@ -95,7 +95,7 @@ FOOTER = """<footer>
         <p class="tag">La serpillière pour raclette tenue par le centre. Lancement prévu début 2027. Les prix affichés sont ceux prévus pour le lancement.</p>
       </div>
       <div><h2>Produit</h2><ul><li><a href="produit.html">NOMBRILL Classic</a></li><li><a href="gamme.html">La gamme</a></li><li><a href="pose.html">La pose</a></li></ul></div>
-      <div><h2>Aide</h2><ul><li><a href="compatibilite.html">Compatibilité</a></li><li><a href="aide.html">Questions fréquentes</a></li><li><a href="conseils.html">Conseils</a></li><li><a href="retractation.html">Retours</a></li><li><a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a></li></ul></div>
+      <div><h2>Aide</h2><ul><li><a href="compatibilite.html">Compatibilité</a></li><li><a href="aide.html">Questions fréquentes</a></li><li><a href="conseils.html">Conseils</a></li><li><a href="retractation.html">Retours</a></li><li><a href="avis.html">Donner votre avis</a></li><li><a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a></li></ul></div>
       <div><h2>Informations</h2><ul><li><a href="cgv.html">Conditions de vente</a></li><li><a href="mentions.html">Mentions légales</a></li><li><a href="confidentialite.html">Données personnelles</a></li></ul></div>
     </div>
     <div class="legal"><span>© 2026 NOMBRILL</span><span>Images : rendus 3D et visuels de présentation du prototype, créés par ordinateur</span><span>Modèle déposé, INPI n° 20264220</span></div>
@@ -134,14 +134,14 @@ def build(pages):
         with open(os.path.join(DIST, fname), "w", encoding="utf-8") as f:
             f.write(page(fname, title, body, **extra))
     base = "https://nombrill.fr/"
-    pub = [p[0] for p in pages if p[0] not in ("admin.html", "merci.html", "404.html")]
+    pub = [p[0] for p in pages if p[0] not in NOINDEX]
     with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for n in pub:
             f.write(f"  <url><loc>{base}{'' if n == 'index.html' else n}</loc><lastmod>{datetime.date.today().isoformat()}</lastmod></url>\n")
         f.write("</urlset>\n")
     with open(os.path.join(DIST, "robots.txt"), "w") as f:
-        f.write("User-agent: *\nDisallow: /merci.html\nSitemap: " + base + "sitemap.xml\n")
+        f.write("User-agent: *\nDisallow: /merci.html\nDisallow: /merci-avis.html\nDisallow: /merci-retour.html\nSitemap: " + base + "sitemap.xml\n")
     shutil.copy(os.path.join(ROOT, "static_netlify.toml"), os.path.join(DIST, "netlify.toml"))
     # la page d'administration ne sert que dans l'aperçu claude.ai : elle n'est pas publiée sur Netlify
     for f in ("admin.html", os.path.join("assets", "admin.js")):

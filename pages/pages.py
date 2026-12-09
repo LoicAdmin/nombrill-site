@@ -384,7 +384,7 @@ AIDE = f"""
 <section style="padding-bottom:112px">
   <div class="wrap faq-grid">
     <div class="acc">{faq_html}</div>
-    <aside class="contact-card"><h2>Une autre question ?</h2><p>Écrivez-nous, réponse sous 48 h ouvrées.</p><p><b><a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a></b></p></aside>
+    <aside class="contact-card"><h2>Une autre question ?</h2><p>Écrivez-nous, réponse sous 48 h ouvrées.</p><p><b><a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a></b></p><p>Un avis, une idée ? <a href="avis.html">Donnez votre avis</a></p></aside>
   </div>
 </section>
 """
@@ -407,7 +407,8 @@ CGV = legal("cgv", "Conditions de vente", "Conditions générales de vente", """
 <h2>4. Commande</h2><p>La commande est passée par le panier, après acceptation des présentes conditions, puis validée sur la page de paiement. Un e-mail de confirmation récapitule la commande.</p>
 <h2>5. Paiement</h2><p>Le paiement se fait en une fois, à la commande, par carte bancaire via un prestataire de paiement sécurisé, précisé à l'ouverture de la vente. Le vendeur n'a jamais accès aux données bancaires.</p>
 <h2>6. Livraison</h2><p>Livraison en France métropolitaine par Colissimo, à domicile, sous 2 à 4 jours ouvrés après le paiement. En cas de retard, le client peut résoudre la vente dans les conditions prévues par le Code de la consommation.</p>
-<h2>7. Droit de rétractation</h2><p>Le client dispose de 14 jours à compter de la réception pour se rétracter, sans avoir à se justifier. Les frais de retour sont à sa charge. Le remboursement intervient dans les 14 jours suivant la rétractation, par le même moyen de paiement. Un produit lavé ou utilisé au-delà de ce qui est nécessaire pour l'essayer peut faire l'objet d'une déduction.</p>
+<h2>7. Droit de rétractation</h2><p>Le client dispose de 14 jours à compter de la réception pour se rétracter, sans avoir à se justifier. Les frais de retour sont à sa charge. Le remboursement intervient dans les 14 jours suivant la rétractation, par le même moyen de paiement. Un produit lavé ou utilisé au-delà de ce qui est nécessaire pour l'essayer peut faire l'objet d'une déduction.</p><p>Le client exerce ce droit avec le formulaire de demande de retour de la page <a href="retractation.html">Retours</a>, ou par toute déclaration claire envoyée à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>. Il peut aussi utiliser le modèle ci-dessous.</p>
+<p class="form"><b>Modèle de formulaire de rétractation</b><br>À l'attention de Loïc Martinot, 13 rue de Senlis, 59176 Masny, <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a> : je vous notifie par la présente ma rétractation du contrat portant sur la vente du bien ci-dessous. Commandé le : … Reçu le : … Nom : … Adresse : … Signature (sauf envoi par e-mail) : … Date : …</p>
 <h2>8. Garanties</h2><p>Les produits bénéficient de la garantie légale de conformité de 2 ans et de la garantie contre les vices cachés.</p>
 <h2>9. Réclamations et médiation</h2><p>Toute réclamation est d'abord adressée par écrit à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>. Conformément aux dispositions du Code de la consommation concernant « le processus de médiation des litiges de la consommation », après nous avoir sollicités et à défaut de réponse vous satisfaisant, vous avez la possibilité de recourir gratuitement à une procédure de médiation de la consommation auprès de : CM2C, 49 rue de Ponthieu, 75008 Paris. Tél. : 01 89 47 00 14. Site internet : <a href="https://www.cm2c.net/declarer-un-litige.php">https://www.cm2c.net/declarer-un-litige.php</a>. Mail : <a href="mailto:litiges@cm2c.net">litiges@cm2c.net</a>.</p>
 <h2>10. Données personnelles</h2><p>Voir la page <a href="confidentialite.html">Données personnelles</a>.</p>
@@ -429,16 +430,102 @@ CONFID = legal("donnees", "Données personnelles", "Données personnelles", """
 <h2>Cookies et stockage dans le navigateur</h2><p>Le site ne dépose aucun cookie de mesure d'audience, de publicité ou de réseau social. Le contenu du panier et une copie temporaire des textes du site sont gardés dans votre navigateur (stockage local et stockage de session), uniquement pour faire fonctionner le site. Ces éléments ne demandent pas de consentement, et vous pouvez les effacer à tout moment dans les réglages de votre navigateur. Les polices et les scripts du site sont hébergés sur le site, à l'exception de l'outil de mesure d'audience décrit ci-dessous.</p>
 <h2>Mesure d'audience</h2><p>Le site compte ses visites avec Cloudflare Web Analytics (Cloudflare, Inc., États-Unis), sans cookie et sans rien enregistrer dans votre navigateur. Le service donne des chiffres globaux (pages vues, visites, pages d'arrivée, type d'appareil) et ne suit pas les visiteurs individuellement. Pour cela, votre navigateur charge un petit script depuis les serveurs de Cloudflare, qui reçoivent, comme tout serveur web, votre adresse IP et l'adresse de la page consultée. Base légale : notre intérêt légitime à connaître la fréquentation du site.</p>
 <h2>Inscription au lancement</h2><p>Si vous laissez votre e-mail dans le formulaire « Prévenez-moi du lancement », il sert uniquement à vous envoyer un message le jour de l'ouverture de la boutique. Il est enregistré par notre hébergeur Netlify (États-Unis, encadré par les clauses contractuelles types de la Commission européenne), n'est jamais vendu ni transmis, et il est supprimé au plus tard 3 mois après l'ouverture. Base légale : votre consentement, que vous pouvez retirer à tout moment par simple e-mail.</p>
+<h2>Formulaire d'avis</h2><p>Si vous écrivez via la page « Votre avis », votre message, votre note et, si vous les donnez, votre prénom et votre e-mail sont enregistrés par notre hébergeur Netlify (États-Unis, encadré par les clauses contractuelles types de la Commission européenne). Ils servent à vous répondre et à améliorer le produit, et sont supprimés au plus tard 2 ans après votre message. Votre avis n'est publié sur le site que si vous avez coché la case prévue, avec votre prénom seulement. Base légale : votre consentement, que vous pouvez retirer à tout moment par simple e-mail.</p>
+<h2>Demande de retour</h2><p>Si vous utilisez le formulaire de la page « Retours », vos nom, e-mail, adresse et références de commande servent uniquement à traiter votre retour et votre remboursement. Ils sont enregistrés par notre hébergeur Netlify et conservés avec les données de la commande, pendant la durée légale. Base légale : l'exécution du contrat de vente.</p>
 <h2>Commandes</h2><p>À l'ouverture de la vente, les données de commande (nom, adresse, e-mail) serviront à traiter le paiement et la livraison, et seront conservées pendant la durée légale.</p>
 <p>Vous pouvez accéder à vos données, les faire rectifier ou supprimer en écrivant à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>. Vous pouvez aussi saisir la CNIL.</p>
 """)
 
+AVIS_FORM = """
+<form class="avis" id="avis-form" name="avis" method="POST" action="/merci-avis.html" data-netlify="true" netlify-honeypot="site-web" data-avis>
+  <input type="hidden" name="form-name" value="avis">
+  <p class="hp"><label>Ne pas remplir <input name="site-web" tabindex="-1" autocomplete="off"></label></p>
+  <div class="row">
+    <fieldset><legend>C'est à propos de…</legend><div class="choices">
+      <label><input type="radio" name="sujet" value="Avis sur le produit" checked><span>Mon avis sur le produit</span></label>
+      <label><input type="radio" name="sujet" value="Idée ou suggestion"><span>Une idée, une suggestion</span></label>
+      <label><input type="radio" name="sujet" value="Problème sur le site"><span>Un problème sur le site</span></label>
+      <label><input type="radio" name="sujet" value="Autre"><span>Autre chose</span></label>
+    </div></fieldset>
+    <fieldset class="note"><legend>Votre note <span class="opt">(facultatif)</span></legend>
+      <div class="stars">
+        <input type="radio" id="note5" name="note" value="5"><label for="note5" title="5 sur 5"><span class="sr">5 sur 5</span></label>
+        <input type="radio" id="note4" name="note" value="4"><label for="note4" title="4 sur 5"><span class="sr">4 sur 5</span></label>
+        <input type="radio" id="note3" name="note" value="3"><label for="note3" title="3 sur 5"><span class="sr">3 sur 5</span></label>
+        <input type="radio" id="note2" name="note" value="2"><label for="note2" title="2 sur 5"><span class="sr">2 sur 5</span></label>
+        <input type="radio" id="note1" name="note" value="1"><label for="note1" title="1 sur 5"><span class="sr">1 sur 5</span></label>
+      </div>
+    </fieldset>
+    <p><label for="avis-msg">Votre message</label><textarea id="avis-msg" name="message" rows="6" required maxlength="3000" placeholder="Ce qui vous plaît, ce qui vous gêne, ce qui vous manque…"></textarea></p>
+    <div class="duo">
+      <p><label for="avis-nom">Prénom <span class="opt">(facultatif)</span></label><input id="avis-nom" name="prenom" autocomplete="given-name" maxlength="60"></p>
+      <p><label for="avis-mail">E-mail <span class="opt">(facultatif, pour vous répondre)</span></label><input id="avis-mail" type="email" name="email" autocomplete="email" placeholder="vous@exemple.fr"></p>
+    </div>
+    <p class="check"><label><input type="checkbox" name="publication" value="oui"> J'accepte que mon avis soit publié sur le site, avec mon prénom seulement.</label></p>
+    <p><button class="btn primary" type="submit">Envoyer</button></p>
+    <p class="fine">Vos réponses sont enregistrées par notre hébergeur Netlify et ne servent qu'à améliorer NOMBRILL et à vous répondre. <a href="confidentialite.html">En savoir plus</a></p>
+  </div>
+  <p class="ok" role="status" hidden>Merci, votre message est bien arrivé !</p>
+</form>
+"""
+
 RETRACT = legal("retour", "Retours", "Retours et droit de rétractation", """
 <p>Vous avez 14 jours à compter de la réception de votre commande pour changer d'avis, sans donner de raison. Les frais de retour restent à votre charge.</p>
 <h2>Comment faire</h2>
-<ol><li>Envoyez une déclaration claire à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>, ou le formulaire ci-dessous.</li><li>Renvoyez le produit à 13 rue de Senlis, 59176 Masny dans les 14 jours suivant votre déclaration.</li><li>Vous êtes remboursé dans les 14 jours, par le même moyen de paiement.</li></ol>
-<h2>Formulaire de rétractation</h2>
-<p class="form">À l'attention de Loïc Martinot, 13 rue de Senlis, 59176 Masny, <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a> : je vous notifie par la présente ma rétractation du contrat portant sur la vente du bien ci-dessous. Commandé le : … Reçu le : … Nom : … Adresse : … Signature (sauf envoi par e-mail) : … Date : …</p>
+<ol><li>Remplissez le formulaire de retour ci-dessous, ou envoyez une déclaration claire à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>. Vous recevez un accusé de réception par e-mail.</li><li>Renvoyez le produit à 13 rue de Senlis, 59176 Masny dans les 14 jours suivant votre déclaration.</li><li>Vous êtes remboursé dans les 14 jours, par le même moyen de paiement.</li></ol>
+<h2 id="demande">Demander un retour</h2>
+<form class="avis" id="retour-form" name="retour" method="POST" action="/merci-retour.html" data-netlify="true" netlify-honeypot="site-web" data-avis>
+  <input type="hidden" name="form-name" value="retour">
+  <p class="hp"><label>Ne pas remplir <input name="site-web" tabindex="-1" autocomplete="off"></label></p>
+  <div class="row">
+    <div class="duo">
+      <p><label for="r-nom">Nom et prénom</label><input id="r-nom" name="nom" required autocomplete="name" maxlength="100"></p>
+      <p><label for="r-mail">E-mail</label><input id="r-mail" type="email" name="email" required autocomplete="email" placeholder="vous@exemple.fr"></p>
+    </div>
+    <p><label for="r-adr">Adresse de livraison</label><input id="r-adr" name="adresse" required autocomplete="street-address" maxlength="200"></p>
+    <div class="duo">
+      <p><label for="r-cmd">Numéro ou date de commande</label><input id="r-cmd" name="commande" required maxlength="60"></p>
+      <p><label for="r-recu">Reçu le <span class="opt">(facultatif)</span></label><input id="r-recu" type="date" name="recu_le"></p>
+    </div>
+    <div class="duo">
+      <p><label for="r-art">Article à retourner</label><select id="r-art" name="article" required><option value="">Choisir…</option><option>NOMBRILL Classic</option><option>Pack de démarrage (1 collier et 3 toiles)</option></select></p>
+      <p><label for="r-col">Taille du collier</label><select id="r-col" name="collier"><option value="">Je ne sais pas</option><option>20 mm</option><option>21 mm</option><option>22 mm</option><option>23 mm</option><option>24 mm</option><option>25 mm</option><option>26 mm</option><option>27 mm</option><option>28 mm</option></select></p>
+    </div>
+    <div class="duo">
+      <p><label for="r-qte">Quantité</label><select id="r-qte" name="quantite"><option>1</option><option>2</option><option>3</option><option>4</option><option>5 ou plus</option></select></p>
+      <p><label for="r-etat">État de l'article</label><select id="r-etat" name="etat" required><option value="">Choisir…</option><option>Neuf, jamais sorti de l'emballage</option><option>Essayé une fois</option><option>Utilisé ou lavé</option></select></p>
+    </div>
+    <fieldset><legend>Motif du retour <span class="opt">(facultatif, vous n'avez pas à vous justifier)</span></legend><div class="choices">
+      <label><input type="radio" name="motif" value="Ne va pas sur ma raclette"><span>Ne va pas sur ma raclette</span></label>
+      <label><input type="radio" name="motif" value="Mauvaise taille de collier"><span>Mauvaise taille de collier</span></label>
+      <label><input type="radio" name="motif" value="Article abîmé ou défectueux"><span>Article abîmé ou défectueux</span></label>
+      <label><input type="radio" name="motif" value="Erreur dans la commande"><span>Erreur dans la commande</span></label>
+      <label><input type="radio" name="motif" value="Ne me convient pas"><span>Ne me convient pas</span></label>
+      <label><input type="radio" name="motif" value="Autre"><span>Autre</span></label>
+    </div></fieldset>
+    <p><label for="r-msg">Précisions <span class="opt">(facultatif)</span></label><textarea id="r-msg" name="precisions" rows="3" maxlength="2000"></textarea></p>
+    <p class="check"><label><input type="checkbox" name="declaration" value="oui" required> Je vous notifie ma rétractation du contrat de vente des articles ci-dessus.</label></p>
+    <p><button class="btn primary" type="submit">Envoyer ma demande de retour</button></p>
+    <p class="fine">Votre demande est enregistrée par notre hébergeur Netlify et sert uniquement à traiter votre retour. <a href="confidentialite.html">En savoir plus</a></p>
+  </div>
+  <p class="ok" role="status" hidden>Demande reçue. Vous allez recevoir un accusé de réception par e-mail avec la marche à suivre pour renvoyer le colis.</p>
+</form>
+<p>Un avis ou une idée plutôt qu'un retour ? <a href="avis.html">Donnez votre avis</a>.</p>
+""")
+
+AVIS = legal("avis", "Votre avis", "Votre avis nous aide", """
+<p>Une remarque sur le site, une idée, une question, ou votre avis après avoir essayé NOMBRILL : écrivez-nous ici. Chaque message est lu par Loïc, qui fabrique NOMBRILL. Si vous laissez votre e-mail, il vous répond.</p>
+""" + AVIS_FORM + """
+""")
+
+MERCI_RETOUR = legal("merci-retour", "Retours", "Demande de retour reçue", """
+<p>Votre demande est bien arrivée. Vous allez recevoir un accusé de réception par e-mail, avec l'adresse et la marche à suivre pour renvoyer le colis.</p>
+<p><a href="index.html">Retour à l'accueil</a></p>
+""")
+
+MERCI_AVIS = legal("merci-avis", "Votre avis", "Merci pour votre message", """
+<p>Il est bien arrivé et sera lu avec attention. Si vous avez laissé votre e-mail, vous aurez une réponse sous 48 h ouvrées.</p>
+<p><a href="index.html">Retour à l'accueil</a></p>
 """)
 
 MERCI = """
@@ -468,6 +555,10 @@ PAGES = [
     ("confidentialite.html", "Données personnelles, NOMBRILL", CONFID, {}),
     ("retractation.html", "Retours et rétractation, NOMBRILL", RETRACT, {}),
     ("admin.html", "Administration, NOMBRILL", ADMIN, {"scripts": '<script src="assets/admin.js"></script>'}),
+    ("avis.html", "Donner votre avis, NOMBRILL", AVIS,
+     {"desc": "Un avis, une idée ou une question sur la serpillière pour raclette NOMBRILL : écrivez-nous, chaque message est lu."}),
+    ("merci-avis.html", "Merci pour votre message, NOMBRILL", MERCI_AVIS, {}),
+    ("merci-retour.html", "Demande de retour reçue, NOMBRILL", MERCI_RETOUR, {}),
     ("404.html", "Page introuvable, NOMBRILL", NOTFOUND, {}),
     ("merci.html", "Merci pour votre commande, NOMBRILL", MERCI, {"body_attr": " data-clear-cart"}),
 ]
