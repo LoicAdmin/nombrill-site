@@ -238,7 +238,7 @@ PRODUIT = f"""
             <li>N'utilisez plus la toile si une pression ou le collier est abîmé.</li>
             <li>Entretien : lavage en machine 60 °C maximum, pressions fermées. Pas d'eau de Javel pure. Séchage à l'air, pas de sèche-linge.</li>
           </ul></div></details>
-          <details><summary>Livraison et retours</summary><div class="body"><p>Colissimo à domicile en France métropolitaine : <span data-ship="1">5,90 €</span> par commande, quel que soit le nombre de serpillières. Le total s'affiche dans le panier avant le paiement.</p><p>Vous avez 14 jours après réception pour vous rétracter. <a href="retractation.html">Comment faire</a></p></div></details>
+          <details><summary>Livraison et retours</summary><div class="body"><p>Colissimo à domicile en France métropolitaine : <span data-ship="1">5,90 €</span> par commande, quel que soit le nombre de serpillières. Le total s'affiche dans le panier avant le paiement. Expédition sous 3 jours ouvrés après le paiement, puis 2 jours ouvrables environ de transport.</p><p>Vous avez 14 jours après réception pour vous rétracter. <a href="retractation.html">Comment faire</a></p></div></details>
         </div>
       </div>
     </div>
@@ -355,7 +355,7 @@ FAQ = [
     ("Sur quels sols l'utiliser ?", "Tous les sols durs qu'on lave à l'eau : carrelage, lino et vinyle, tomettes. Pour le parquet vitrifié et le béton ciré, mieux vaut une microfibre bien essorée. Ce sera la Duo Micro."),
     ("Le manche ou la raclette sont-ils fournis ?", "Non. NOMBRILL est vendue seule, pour s'adapter à la raclette que vous avez déjà."),
     ("Comment laver la serpillière ?", "En machine à 60 °C maximum, pressions fermées pour qu'elles ne s'accrochent pas. Évitez l'eau de Javel pure et faites sécher à l'air libre."),
-    ("Combien coûte la livraison ?", "Colissimo à domicile en France métropolitaine : <span data-ship='1'>5,90 €</span> par commande, quel que soit le nombre de serpillières. Le total s'affiche dans le panier avant le paiement."),
+    ("Combien coûte la livraison ?", "Colissimo à domicile en France métropolitaine : <span data-ship='1'>5,90 €</span> par commande, quel que soit le nombre de serpillières. Le total s'affiche dans le panier avant le paiement. Expédition sous 3 jours ouvrés après le paiement, puis 2 jours ouvrables environ de transport."),
     ("Comment renvoyer un article ?", "Vous avez 14 jours après réception pour changer d'avis. La marche à suivre est sur la page <a href=\"retractation.html\">Retours</a>."),
     ("Quand sera-t-elle disponible ?", "Lancement prévu début 2027, après les tests du prototype. Classic sort en premier, les autres toiles suivront. Pour être prévenu le jour de l'ouverture, laissez votre e-mail en bas de cette page."),
 ]
@@ -376,7 +376,7 @@ AIDE = f"""
       <dt>Quelle raclette ?</dt><dd>Une raclette à manche central, vissé ou fixe, de 35 à 45 cm de large. Pas les raclettes à étrier ni à manche sur le côté.</dd>
       <dt>Quel manche ?</dt><dd>Mesurez son diamètre avec un mètre ou une règle : entre 2 et 2,8 cm, c'est compatible. <a href="compatibilite.html">Trouver ma taille de manche</a></dd>
       <dt>Lavage ?</dt><dd>En machine, 60 °C maximum, pressions fermées. Séchage à l'air libre.</dd>
-      <dt>Livraison ?</dt><dd>Colissimo à domicile, en France métropolitaine, <span data-ship="1">5,90 €</span> par commande.</dd>
+      <dt>Livraison ?</dt><dd>Colissimo à domicile, en France métropolitaine, <span data-ship="1">5,90 €</span> par commande, expédiée sous 3 jours ouvrés.</dd>
       <dt>Quand ouvre la vente ?</dt><dd>Lancement prévu début 2027. <a href="#lancement">Être prévenu du lancement</a></dd>
     </dl>
   </div>
@@ -406,7 +406,7 @@ CGV = legal("cgv", "Conditions de vente", "Conditions générales de vente", """
 <h2>3. Prix</h2><p>Les prix sont indiqués en euros. TVA non applicable, article 293 B du CGI (franchise en base de TVA). Les frais de livraison s'ajoutent selon le nombre d'articles et sont indiqués dans le panier, avant la commande.</p>
 <h2>4. Commande</h2><p>La commande est passée par le panier, après acceptation des présentes conditions, puis validée sur la page de paiement. Un e-mail de confirmation récapitule la commande.</p>
 <h2>5. Paiement</h2><p>Le paiement se fait en une fois, à la commande, par carte bancaire via un prestataire de paiement sécurisé, précisé à l'ouverture de la vente. Le vendeur n'a jamais accès aux données bancaires.</p>
-<h2>6. Livraison</h2><p>Livraison en France métropolitaine par Colissimo, à domicile, sous 2 à 4 jours ouvrés après le paiement. En cas de retard, le client peut résoudre la vente dans les conditions prévues par le Code de la consommation.</p>
+<h2>6. Livraison</h2><p>Livraison en France métropolitaine par Colissimo, à domicile. La commande est expédiée sous 3 jours ouvrés après le paiement, puis Colissimo la livre en 2 jours ouvrables environ, soit 2 à 5 jours ouvrables en tout. Le numéro de suivi est envoyé par e-mail à l'expédition. En cas de retard, le client peut résoudre la vente dans les conditions prévues par le Code de la consommation.</p>
 <h2>7. Droit de rétractation</h2><p>Le client dispose de 14 jours à compter de la réception pour se rétracter, sans avoir à se justifier. Les frais de retour sont à sa charge. Le remboursement intervient dans les 14 jours suivant la rétractation, par le même moyen de paiement. Un produit lavé ou utilisé au-delà de ce qui est nécessaire pour l'essayer peut faire l'objet d'une déduction.</p><p>Le client exerce ce droit avec le formulaire de demande de retour de la page <a href="retractation.html">Retours</a>, ou par toute déclaration claire envoyée à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>. Il peut aussi utiliser le modèle ci-dessous.</p>
 <p class="form"><b>Modèle de formulaire de rétractation</b><br>À l'attention de Loïc Martinot, 13 rue de Senlis, 59176 Masny, <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a> : je vous notifie par la présente ma rétractation du contrat portant sur la vente du bien ci-dessous. Commandé le : … Reçu le : … Nom : … Adresse : … Signature (sauf envoi par e-mail) : … Date : …</p>
 <h2>8. Garanties</h2><p>Les produits bénéficient de la garantie légale de conformité de 2 ans et de la garantie contre les vices cachés.</p>
