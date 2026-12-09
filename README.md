@@ -29,3 +29,8 @@ date: AAAA-MM-JJ
 ```
 
 suivi du texte en HTML simple (`<p>`, `<h2>`, `<ul>`, liens vers les pages du site). `python3 build.py` crée la page `conseils-mot-cle.html`, l'ajoute à la page Conseils et au plan du site.
+
+## Formulaires et accusé de réception
+
+- Les formulaires `lancement`, `avis` et `retour` sont reçus par Netlify Forms (Netlify > Forms).
+- `netlify/functions/submission-created.mjs` envoie automatiquement au client un accusé de réception de sa demande de retour, par Brevo. Variables d'environnement à régler dans Netlify : `BREVO_API_KEY` (obligatoire) et `EXPEDITEUR` (facultatif, `contact@nombrill.fr` par défaut, adresse validée dans Brevo).
