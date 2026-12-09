@@ -23,3 +23,16 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
+
+# Flux produit lu par Google Merchant Center
+[[headers]]
+  for = "/flux-google.tsv"
+  [headers.values]
+    Content-Type = "text/tab-separated-values; charset=utf-8"
+    Cache-Control = "public, max-age=3600"
+
+# Adresse du QR code imprimé : nombrill.fr/qr affiche la copie de l'accueil (qr.html), comptée à part dans les statistiques
+[[redirects]]
+  from = "/qr"
+  to = "/qr.html"
+  status = 200
