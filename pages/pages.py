@@ -487,8 +487,23 @@ RETRACT = legal("retour", "Retours", "Retours et droit de rétractation", """
       <p><label for="r-cmd">Numéro ou date de commande</label><input id="r-cmd" name="commande" required maxlength="60"></p>
       <p><label for="r-recu">Reçu le <span class="opt">(facultatif)</span></label><input id="r-recu" type="date" name="recu_le"></p>
     </div>
-    <p><label for="r-art">Article(s) à retourner</label><input id="r-art" name="articles" required maxlength="200" placeholder="Ex. : 1 NOMBRILL Classic, collier 24 mm"></p>
-    <p><label for="r-msg">Motif <span class="opt">(facultatif, vous n'avez pas à vous justifier)</span></label><textarea id="r-msg" name="motif" rows="4" maxlength="2000"></textarea></p>
+    <div class="duo">
+      <p><label for="r-art">Article à retourner</label><select id="r-art" name="article" required><option value="">Choisir…</option><option>NOMBRILL Classic</option><option>Pack de démarrage (1 collier et 3 toiles)</option></select></p>
+      <p><label for="r-col">Taille du collier</label><select id="r-col" name="collier"><option value="">Je ne sais pas</option><option>20 mm</option><option>21 mm</option><option>22 mm</option><option>23 mm</option><option>24 mm</option><option>25 mm</option><option>26 mm</option><option>27 mm</option><option>28 mm</option></select></p>
+    </div>
+    <div class="duo">
+      <p><label for="r-qte">Quantité</label><select id="r-qte" name="quantite"><option>1</option><option>2</option><option>3</option><option>4</option><option>5 ou plus</option></select></p>
+      <p><label for="r-etat">État de l'article</label><select id="r-etat" name="etat" required><option value="">Choisir…</option><option>Neuf, jamais sorti de l'emballage</option><option>Essayé une fois</option><option>Utilisé ou lavé</option></select></p>
+    </div>
+    <fieldset><legend>Motif du retour <span class="opt">(facultatif, vous n'avez pas à vous justifier)</span></legend><div class="choices">
+      <label><input type="radio" name="motif" value="Ne va pas sur ma raclette"><span>Ne va pas sur ma raclette</span></label>
+      <label><input type="radio" name="motif" value="Mauvaise taille de collier"><span>Mauvaise taille de collier</span></label>
+      <label><input type="radio" name="motif" value="Article abîmé ou défectueux"><span>Article abîmé ou défectueux</span></label>
+      <label><input type="radio" name="motif" value="Erreur dans la commande"><span>Erreur dans la commande</span></label>
+      <label><input type="radio" name="motif" value="Ne me convient pas"><span>Ne me convient pas</span></label>
+      <label><input type="radio" name="motif" value="Autre"><span>Autre</span></label>
+    </div></fieldset>
+    <p><label for="r-msg">Précisions <span class="opt">(facultatif)</span></label><textarea id="r-msg" name="precisions" rows="3" maxlength="2000"></textarea></p>
     <p class="check"><label><input type="checkbox" name="declaration" value="oui" required> Je vous notifie ma rétractation du contrat de vente des articles ci-dessus.</label></p>
     <p><button class="btn primary" type="submit">Envoyer ma demande de retour</button></p>
     <p class="fine">Votre demande est enregistrée par notre hébergeur Netlify et sert uniquement à traiter votre retour. <a href="confidentialite.html">En savoir plus</a></p>
