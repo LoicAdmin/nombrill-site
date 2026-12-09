@@ -4,6 +4,10 @@
   publish = "dist"
   command = ""
 
+# Fonctions (hors du dossier publié) : accusé de réception automatique des demandes de retour
+[functions]
+  directory = "netlify/functions"
+
 # Sécurité : HTTPS imposé, pas d'affichage dans un cadre, scripts limités à des sources connues
 [[headers]]
   for = "/*"

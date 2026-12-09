@@ -36,3 +36,8 @@ suivi du texte en HTML simple (`<p>`, `<h2>`, `<ul>`, liens vers les pages du si
 - `python3 build.py` écrit les données structurées de `produit.html` (produit, prix, disponibilité), celles de l'accueil (boutique, livraison, retours) et le flux `flux-google.tsv`, publié sur https://nombrill.fr/flux-google.tsv.
 - Tant que `VENTE_OUVERTE = False`, Google lit « en rupture de stock » : le produit n'est pas affiché. Le jour de l'ouverture, passer à `True`, relancer `python3 build.py` et pousser sur `main`.
 - Le prix et les frais de port de `PRODUIT_GOOGLE` doivent rester égaux à ceux du Google Sheet : Google refuse la fiche si le prix affiché diffère.
+
+## Formulaires et accusé de réception
+
+- Les formulaires `lancement`, `avis` et `retour` sont reçus par Netlify Forms (Netlify > Forms).
+- `netlify/functions/submission-created.mjs` envoie automatiquement au client un accusé de réception de sa demande de retour, par Brevo. Variables d'environnement à régler dans Netlify : `BREVO_API_KEY` (obligatoire) et `EXPEDITEUR` (facultatif, `contact@nombrill.fr` par défaut, adresse validée dans Brevo).
