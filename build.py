@@ -34,6 +34,7 @@ STATS = ("<script type=\"module\" src=\"https://static.cloudflareinsights.com/be
 
 # Fiche produit pour Google (données structurées de produit.html et flux Merchant Center).
 # Le jour de l'ouverture de la vente : VENTE_OUVERTE = True, puis python3 build.py.
+# Délais (décision du 6/12) : expédition sous 3 jours ouvrés après le paiement, puis Colissimo en 2 jours environ.
 # Le prix et les frais de port doivent rester égaux à ceux du Google Sheet et du panier.
 VENTE_OUVERTE = False
 PRODUIT_GOOGLE = {
@@ -59,12 +60,12 @@ LDJSON = ('<script type="application/ld+json">' + json.dumps({
         "@type": "ShippingService", "name": "Colissimo à domicile",
         "description": "Colissimo à domicile en France métropolitaine, même prix quel que soit le nombre de serpillières.",
         "fulfillmentType": "https://schema.org/FulfillmentTypeDelivery",
-        "handlingTime": {"@type": "ServicePeriod", "duration": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "DAY"}},
+        "handlingTime": {"@type": "ServicePeriod", "duration": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 3, "unitCode": "DAY"}},
         "shippingConditions": [{
             "@type": "ShippingConditions",
             "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "FR"},
             "shippingRate": {"@type": "MonetaryAmount", "value": float(PRODUIT_GOOGLE["port"]), "currency": "EUR"},
-            "transitTime": {"@type": "ServicePeriod", "duration": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 3, "unitCode": "DAY"}}}]},
+            "transitTime": {"@type": "ServicePeriod", "duration": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 2, "unitCode": "DAY"}}}]},
     "hasMerchantReturnPolicy": {
         "@type": "MerchantReturnPolicy", "applicableCountry": "FR", "returnPolicyCountry": "FR",
         "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 14,
