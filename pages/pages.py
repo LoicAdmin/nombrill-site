@@ -539,6 +539,8 @@ MERCI = """
 
 PAGES = [
     ("index.html", "NOMBRILL, la serpillière pour raclette qui se pose sans dévisser", INDEX, {"scripts": '<script src="assets/viewer3d.js?v=20261108c"></script>'}),
+    # Copie de l'accueil ouverte par le QR code imprimé (nombrill.fr/qr) : ses visites se comptent à part dans les statistiques
+    ("qr.html", "NOMBRILL, la serpillière pour raclette qui se pose sans dévisser", INDEX, {"scripts": '<script src="assets/viewer3d.js?v=20261108c"></script>'}),
     ("produit.html", "NOMBRILL Classic, serpillière pour raclette 60 × 50 cm", PRODUIT,
      {"scripts": '<script src="assets/produit.js"></script>',
       "desc": "NOMBRILL Classic : serpillière pour raclette en coton gaufré, 60 × 50 cm, avec œillet central, fente à pressions et collier de 20 à 28 mm."}),
