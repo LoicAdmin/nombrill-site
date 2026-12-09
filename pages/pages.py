@@ -434,17 +434,8 @@ CONFID = legal("donnees", "Données personnelles", "Données personnelles", """
 <p>Vous pouvez accéder à vos données, les faire rectifier ou supprimer en écrivant à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>. Vous pouvez aussi saisir la CNIL.</p>
 """)
 
-RETRACT = legal("retour", "Retours", "Retours et droit de rétractation", """
-<p>Vous avez 14 jours à compter de la réception de votre commande pour changer d'avis, sans donner de raison. Les frais de retour restent à votre charge.</p>
-<h2>Comment faire</h2>
-<ol><li>Envoyez une déclaration claire à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>, ou le formulaire ci-dessous.</li><li>Renvoyez le produit à 13 rue de Senlis, 59176 Masny dans les 14 jours suivant votre déclaration.</li><li>Vous êtes remboursé dans les 14 jours, par le même moyen de paiement.</li></ol>
-<h2>Formulaire de rétractation</h2>
-<p class="form">À l'attention de Loïc Martinot, 13 rue de Senlis, 59176 Masny, <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a> : je vous notifie par la présente ma rétractation du contrat portant sur la vente du bien ci-dessous. Commandé le : … Reçu le : … Nom : … Adresse : … Signature (sauf envoi par e-mail) : … Date : …</p>
-""")
-
-AVIS = legal("avis", "Votre avis", "Votre avis nous aide", """
-<p>Une remarque sur le site, une idée, une question, ou votre avis après avoir essayé NOMBRILL : écrivez-nous ici. Chaque message est lu par Loïc, qui fabrique NOMBRILL. Si vous laissez votre e-mail, il vous répond.</p>
-<form class="avis" name="avis" method="POST" action="/merci-avis.html" data-netlify="true" netlify-honeypot="site-web" data-avis>
+AVIS_FORM = """
+<form class="avis" id="avis-form" name="avis" method="POST" action="/merci-avis.html" data-netlify="true" netlify-honeypot="site-web" data-avis>
   <input type="hidden" name="form-name" value="avis">
   <p class="hp"><label>Ne pas remplir <input name="site-web" tabindex="-1" autocomplete="off"></label></p>
   <div class="row">
@@ -452,6 +443,7 @@ AVIS = legal("avis", "Votre avis", "Votre avis nous aide", """
       <label><input type="radio" name="sujet" value="Avis sur le produit" checked><span>Mon avis sur le produit</span></label>
       <label><input type="radio" name="sujet" value="Idée ou suggestion"><span>Une idée, une suggestion</span></label>
       <label><input type="radio" name="sujet" value="Problème sur le site"><span>Un problème sur le site</span></label>
+      <label><input type="radio" name="sujet" value="Retour d'un produit"><span>Retourner un produit</span></label>
       <label><input type="radio" name="sujet" value="Autre"><span>Autre chose</span></label>
     </div></fieldset>
     <fieldset class="note"><legend>Votre note <span class="opt">(facultatif)</span></legend>
@@ -474,6 +466,23 @@ AVIS = legal("avis", "Votre avis", "Votre avis nous aide", """
   </div>
   <p class="ok" role="status" hidden>Merci, votre message est bien arrivé !</p>
 </form>
+"""
+
+RETRACT = legal("retour", "Retours", "Retours et droit de rétractation", """
+<p class="warn">Un retour, un avis ou une idée sur NOMBRILL ? <a href="#avis-form">Écrivez-nous avec le formulaire en bas de page</a>.</p>
+<p>Vous avez 14 jours à compter de la réception de votre commande pour changer d'avis, sans donner de raison. Les frais de retour restent à votre charge.</p>
+<h2>Comment faire</h2>
+<ol><li>Envoyez une déclaration claire à <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a>, ou le formulaire ci-dessous.</li><li>Renvoyez le produit à 13 rue de Senlis, 59176 Masny dans les 14 jours suivant votre déclaration.</li><li>Vous êtes remboursé dans les 14 jours, par le même moyen de paiement.</li></ol>
+<h2>Formulaire de rétractation</h2>
+<p class="form">À l'attention de Loïc Martinot, 13 rue de Senlis, 59176 Masny, <a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a> : je vous notifie par la présente ma rétractation du contrat portant sur la vente du bien ci-dessous. Commandé le : … Reçu le : … Nom : … Adresse : … Signature (sauf envoi par e-mail) : … Date : …</p>
+<h2 id="avis">Un retour, un avis ?</h2>
+<p>Votre avis sur le produit, une idée, un problème, ou une demande de retour : écrivez-nous ici. Pour un retour de produit, indiquez votre nom, la date de commande et laissez votre e-mail.</p>
+""" + AVIS_FORM + """
+""")
+
+AVIS = legal("avis", "Votre avis", "Votre avis nous aide", """
+<p>Une remarque sur le site, une idée, une question, ou votre avis après avoir essayé NOMBRILL : écrivez-nous ici. Chaque message est lu par Loïc, qui fabrique NOMBRILL. Si vous laissez votre e-mail, il vous répond.</p>
+""" + AVIS_FORM + """
 """)
 
 MERCI_AVIS = legal("merci-avis", "Votre avis", "Merci pour votre message", """
@@ -506,7 +515,7 @@ PAGES = [
     ("cgv.html", "Conditions générales de vente, NOMBRILL", CGV, {}),
     ("mentions.html", "Mentions légales, NOMBRILL", MENTIONS, {}),
     ("confidentialite.html", "Données personnelles, NOMBRILL", CONFID, {}),
-    ("retractation.html", "Retours et rétractation, NOMBRILL", RETRACT, {}),
+    ("retractation.html", "Retours, avis et rétractation, NOMBRILL", RETRACT, {}),
     ("admin.html", "Administration, NOMBRILL", ADMIN, {"scripts": '<script src="assets/admin.js"></script>'}),
     ("avis.html", "Donner votre avis, NOMBRILL", AVIS,
      {"desc": "Un avis, une idée ou une question sur la serpillière pour raclette NOMBRILL : écrivez-nous, chaque message est lu."}),
