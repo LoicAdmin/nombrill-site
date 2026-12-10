@@ -359,6 +359,11 @@ FAQ = [
     ("Comment renvoyer un article ?", "Vous avez 14 jours après réception pour changer d'avis. La marche à suivre est sur la page <a href=\"retractation.html\">Retours</a>."),
     ("Quand sera-t-elle disponible ?", "Lancement prévu début 2027, après les tests du prototype. Classic sort en premier, les autres toiles suivront. Pour être prévenu le jour de l'ouverture, laissez votre e-mail en bas de cette page."),
 ]
+import json as _j, re as _r
+FAQ_LD = ('<script type="application/ld+json">' + _j.dumps({
+    "@context": "https://schema.org", "@type": "FAQPage",
+    "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": _r.sub(r"<[^>]+>", "", a)}}
+                   for q, a in FAQ]}, ensure_ascii=False) + "</script>")
 faq_html = "".join(f"<details><summary>{q}</summary><div class=\"body\"><p>{a}</p></div></details>" for q, a in FAQ)
 
 AIDE = f"""
@@ -551,7 +556,7 @@ PAGES = [
      {"scripts": '<script src="assets/compat.js"></script>',
       "desc": "Vérifiez si NOMBRILL va sur votre raclette : raclette à manche central de 35 à 45 cm, manche de 2 à 2,8 cm de diamètre. Trouvez la taille du collier."}),
     ("gamme.html", "Serpillières pour raclette NOMBRILL : Classic et les toiles à venir", GAMME, {"desc": "Les serpillières pour raclette NOMBRILL : Classic en coton gaufré au lancement, puis Duo Micro, Pro, Dose et Nature."}),
-    ("aide.html", "Questions fréquentes sur la serpillière pour raclette NOMBRILL", AIDE, {"desc": "Quelle raclette, quel manche, lavage, livraison et date de lancement : les réponses sur la serpillière pour raclette NOMBRILL."}),
+    ("aide.html", "Questions fréquentes sur la serpillière pour raclette NOMBRILL", AIDE, {"desc": "Quelle raclette, quel manche, lavage, livraison et date de lancement : les réponses sur la serpillière pour raclette NOMBRILL.", "ld": FAQ_LD}),
     ("cgv.html", "Conditions générales de vente, NOMBRILL", CGV, {}),
     ("mentions.html", "Mentions légales, NOMBRILL", MENTIONS, {}),
     ("confidentialite.html", "Données personnelles, NOMBRILL", CONFID, {}),
@@ -567,7 +572,7 @@ PAGES = [
 
 
 # ---------- Conseils : articles écrits dans le dossier articles/ ----------
-import os as _os, re as _re, html as _html
+import os as _os, re as _re, html as _html, json as _json
 
 _ART_DIR = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "articles")
 _MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
@@ -615,4 +620,13 @@ for _a in ARTICLES:
               '<a href="produit.html">Découvrir NOMBRILL Classic</a></p>')
     PAGES.append((_a["fichier"], _html.escape(_a["titre"]) + ", NOMBRILL",
                   legal("art", '<a href="conseils.html">Conseils</a> / ' + _a["titre"], _a["titre"], _corps),
-                  {"desc": _html.escape(_a["description"], quote=True)}))
+                  {"desc": _html.escape(_a["description"], quote=True),
+                   "ld": '<script type="application/ld+json">' + _json.dumps({
+                       "@context": "https://schema.org", "@type": "BlogPosting", "headline": _a["titre"],
+                       "description": _a["description"], "datePublished": _a["date"], "inLanguage": "fr",
+                       "url": "https://nombrill.fr/" + _a["fichier"],
+                       "mainEntityOfPage": "https://nombrill.fr/" + _a["fichier"],
+                       "image": "https://nombrill.fr/img/partage.jpg",
+                       "author": {"@type": "Organization", "name": "NOMBRILL", "url": "https://nombrill.fr/"},
+                       "publisher": {"@type": "Organization", "name": "NOMBRILL", "url": "https://nombrill.fr/"}},
+                       ensure_ascii=False) + "</script>"}))

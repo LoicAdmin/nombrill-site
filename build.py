@@ -50,10 +50,14 @@ PRODUIT_GOOGLE = {
     "categorie": "Maison et jardin > Fournitures ménagères > Produits d'entretien ménager > Serpillières",
 }
 BASE = "https://nombrill.fr/"
+# Page Facebook officielle (créée le 10/12/2026). Ajouter ici les autres réseaux quand ils existeront.
+RESEAUX = [("Facebook", "https://www.facebook.com/profile.php?id=61597436910232")]
 
 LDJSON = ('<script type="application/ld+json">' + json.dumps({
     "@context": "https://schema.org", "@type": "OnlineStore", "name": "NOMBRILL", "url": BASE,
     "logo": BASE + "assets/favicon.svg", "email": "contact@nombrill.fr",
+    "description": "Serpillière pour raclette tenue par le centre, conçue à Masny (Nord). Lancement prévu début 2027.",
+    "sameAs": [u for _, u in RESEAUX],
     "address": {"@type": "PostalAddress", "streetAddress": "13 rue de Senlis", "postalCode": "59176",
                 "addressLocality": "Masny", "addressCountry": "FR"},
     "hasShippingService": {
@@ -103,7 +107,34 @@ def flux_google():
     return "\t".join(k for k, _ in champs) + "\n" + "\t".join(v for _, v in champs) + "\n"
 
 
-def head(title, desc, fname="index.html"):
+def llms_txt(pages):
+    """Résumé du site pour les assistants IA (ChatGPT, Claude, Perplexity…), publié sur nombrill.fr/llms.txt."""
+    g = PRODUIT_GOOGLE
+    import html as h
+    lignes = [
+        "# NOMBRILL", "",
+        "> " + g["description"].replace("Lavable en machine à 60 °C. ", ""),
+        "",
+        "NOMBRILL est une petite marque française (Loïc Martinot, entrepreneur individuel, Masny, Nord). "
+        "Lancement de la vente prévu début 2027 : la boutique n'est pas encore ouverte. "
+        f"Prix prévu : {g['prix'].replace('.', ',')} € la serpillière, livraison Colissimo {g['port'].replace('.', ',')} € en France métropolitaine. "
+        "Les images du site sont des rendus 3D du prototype. Modèle déposé à l'INPI (n° 20264220). Contact : contact@nombrill.fr.",
+        "", "## Pages principales", "",
+    ]
+    for f, t, _, extra in pages:
+        if f in NOINDEX or f.startswith("conseils-"):
+            continue
+        d = extra.get("desc", "")
+        lignes.append(f"- [{h.unescape(t)}]({BASE}{'' if f == 'index.html' else f})" + (f": {h.unescape(d)}" if d else ""))
+    arts = [(f, t, extra) for f, t, _, extra in pages if f.startswith("conseils-")]
+    if arts:
+        lignes += ["", "## Conseils d'entretien des sols", ""]
+        lignes += [f"- [{h.unescape(t)}]({BASE}{f}): {h.unescape(extra.get('desc', ''))}" for f, t, extra in arts]
+    lignes += ["", "## Ailleurs", ""] + [f"- [{n}]({u})" for n, u in RESEAUX]
+    return "\n".join(lignes) + "\n"
+
+
+def head(title, desc, fname="index.html", ld=""):
     url = "https://nombrill.fr/" + ("" if fname == "index.html" else fname)
     seo = (('<meta name="robots" content="noindex">' + ('\n<link rel="canonical" href="https://nombrill.fr/">' if fname == "qr.html" else ""))
            if fname in NOINDEX else
@@ -114,7 +145,8 @@ def head(title, desc, fname="index.html"):
            '<meta property="og:image" content="https://nombrill.fr/img/partage.jpg">\n'
            '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
            '<meta name="twitter:card" content="summary_large_image">' + (("\n" + LDJSON) if fname == "index.html" else "")
-           + (("\n" + produit_ldjson()) if fname == "produit.html" else ""))
+           + (("\n" + produit_ldjson()) if fname == "produit.html" else "")
+           + (("\n" + ld) if ld else ""))
     return f"""<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
@@ -163,7 +195,7 @@ FOOTER = """<footer>
         <p class="tag">La serpillière pour raclette tenue par le centre. Lancement prévu début 2027. Les prix affichés sont ceux prévus pour le lancement.</p>
       </div>
       <div><h2>Produit</h2><ul><li><a href="produit.html">NOMBRILL Classic</a></li><li><a href="gamme.html">La gamme</a></li><li><a href="pose.html">La pose</a></li></ul></div>
-      <div><h2>Aide</h2><ul><li><a href="compatibilite.html">Compatibilité</a></li><li><a href="aide.html">Questions fréquentes</a></li><li><a href="conseils.html">Conseils</a></li><li><a href="retractation.html">Retours</a></li><li><a href="avis.html">Donner votre avis</a></li><li><a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a></li></ul></div>
+      <div><h2>Aide</h2><ul><li><a href="compatibilite.html">Compatibilité</a></li><li><a href="aide.html">Questions fréquentes</a></li><li><a href="conseils.html">Conseils</a></li><li><a href="retractation.html">Retours</a></li><li><a href="avis.html">Donner votre avis</a></li><li><a href="mailto:contact@nombrill.fr">contact@nombrill.fr</a></li>""" + "".join(f'<li><a href="{u}" rel="noopener" target="_blank">Suivre NOMBRILL sur {n}</a></li>' for n, u in RESEAUX) + """</ul></div>
       <div><h2>Informations</h2><ul><li><a href="cgv.html">Conditions de vente</a></li><li><a href="mentions.html">Mentions légales</a></li><li><a href="confidentialite.html">Données personnelles</a></li></ul></div>
     </div>
     <div class="legal"><span>© 2026 NOMBRILL</span><span>Images : rendus 3D et visuels de présentation du prototype, créés par ordinateur</span><span>Modèle déposé, INPI n° 20264220</span></div>
@@ -174,11 +206,11 @@ FOOTER = """<footer>
 <script src="assets/anim.js"></script>"""
 
 
-def page(fname, title, body, desc=DESC_DEFAULT, scripts="", body_attr=""):
+def page(fname, title, body, desc=DESC_DEFAULT, scripts="", body_attr="", ld=""):
     return f"""<!doctype html>
 <html lang="fr">
 <head>
-{head(title, desc, fname)}
+{head(title, desc, fname, ld)}
 </head>
 <body{body_attr}>
 {header(fname)}
@@ -210,6 +242,8 @@ def build(pages):
         f.write("</urlset>\n")
     with open(os.path.join(DIST, "robots.txt"), "w") as f:
         f.write("User-agent: *\nDisallow: /merci.html\nDisallow: /merci-avis.html\nDisallow: /merci-retour.html\nSitemap: " + base + "sitemap.xml\n")
+    with open(os.path.join(DIST, "llms.txt"), "w", encoding="utf-8") as f:
+        f.write(llms_txt(pages))
     with open(os.path.join(DIST, "flux-google.tsv"), "w", encoding="utf-8") as f:
         f.write(flux_google())
     shutil.copy(os.path.join(ROOT, "static_netlify.toml"), os.path.join(DIST, "netlify.toml"))
